@@ -3984,8 +3984,8 @@
   </programme>
   <programme start="20261201060000 -0300" stop="20261201063000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Chapecoense x Palmeiras</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000468532_epg.jpg" />
+    <desc lang="pt">Chapecoense e Palmeiras jogam pela 37ª rodada do Segundo Turno do Brasileirão, na Arena Condá, em Chapecó (SC).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629259_epg.jpg" />
   </programme>
   <programme start="20261201063000 -0300" stop="20261201070000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - São Paulo x Remo</title>
@@ -4014,8 +4014,8 @@
   </programme>
   <programme start="20261201090000 -0300" stop="20261201093000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Internacional x Bragantino</title>
-    <desc lang="pt">Internacional e Bragantino jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileiro, Série A, no Beira-Rio, em Porto Alegre (RS).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001404239_epg.jpg" />
+    <desc lang="pt">Internacional e Bragantino jogam a rodada de ida da Semifinal da Copa do Brasil Feminina, no Beira-Rio, em Porto Alegre (RS).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001594515_epg.jpg" />
   </programme>
   <programme start="20261201093000 -0300" stop="20261201100000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Mirassol x Athletico-PR</title>
@@ -4035,8 +4035,8 @@
   </programme>
   <programme start="20261201113000 -0300" stop="20261201120000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Chapecoense x Palmeiras</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000468532_epg.jpg" />
+    <desc lang="pt">Chapecoense e Palmeiras jogam pela 37ª rodada do Segundo Turno do Brasileirão, na Arena Condá, em Chapecó (SC).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629259_epg.jpg" />
   </programme>
   <programme start="20261201120000 -0300" stop="20261201123000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - São Paulo x Remo</title>
@@ -4065,8 +4065,8 @@
   </programme>
   <programme start="20261201143000 -0300" stop="20261201150000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Internacional x Bragantino</title>
-    <desc lang="pt">Internacional e Bragantino jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileiro, Série A, no Beira-Rio, em Porto Alegre (RS).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001404239_epg.jpg" />
+    <desc lang="pt">Internacional e Bragantino jogam a rodada de ida da Semifinal da Copa do Brasil Feminina, no Beira-Rio, em Porto Alegre (RS).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001594515_epg.jpg" />
   </programme>
   <programme start="20261201150000 -0300" stop="20261201153000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Mirassol x Athletico-PR</title>
@@ -4142,215 +4142,217 @@
   </programme>
   <programme start="20261201230000 -0300" stop="20261201233000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Cruzeiro x Palmeiras</title>
-    <desc lang="pt">Cruzeiro e Palmeiras jogam pela 35ª rodada do Segundo Turno do Campeonato Brasileirão, no Mineirão, em Belo Horizonte (MG).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617200_epg.jpg" />
+    <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001610769_epg.jpg" />
   </programme>
   <programme start="20261201233000 -0300" stop="20261202000000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Grêmio x Bahia</title>
     <desc lang="pt">Grêmio e Bahia jogam pela 35ª rodada do Segundo Turno do Campeonato Brasileirão, na Arena do Grêmio, em Porto Alegre (RS).</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617203_epg.jpg" />
   </programme>
-  <programme start="20261202000000 -0300" stop="20261202001000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">Programação indisponível</title>
+  <programme start="20261202000000 -0300" stop="20261202003000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Corinthians x Botafogo</title>
+    <desc lang="pt">Corinthians e Botafogo jogam pela 35ª rodada do Segundo Turno do Campeonato Brasileirão, na Neo Química Arena, em São Paulo (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617199_epg.jpg" />
   </programme>
-  <programme start="20261202001000 -0300" stop="20261202010000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">Giro da Rodada</title>
-    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
-    <episode-num system="onscreen">S80 E336</episode-num>
+  <programme start="20261202003000 -0300" stop="20261202010000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Vasco x Internacional</title>
+    <desc lang="pt">Vasco e Internacional jogam pela 35ª rodada do Segundo Turno do Campeonato Brasileirão, no São Januário, no Rio de Janeiro (RJ).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617210_epg.jpg" />
   </programme>
   <programme start="20261202010000 -0300" stop="20261202013000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Palmeiras x Flamengo</title>
-    <desc lang="pt">Palmeiras e Flamengo jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, no Nubank Parque, em São Paulo (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617205_epg.jpg" />
+    <title lang="pt">VT - Vitória x Bragantino</title>
+    <desc lang="pt">Vitória e Bragantino jogam pela 35ª rodada do Segundo Turno do Brasileirão, no Manoel Barradas, em Salvador (BA).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617211_epg.jpg" />
   </programme>
   <programme start="20261202013000 -0300" stop="20261202020000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Bahia x Coritiba</title>
-    <desc lang="pt">Bahia e Coritiba jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, na Arena Fonte Nova, em Salvador (BA).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617197_epg.jpg" />
+    <title lang="pt">VT - São Paulo x Fluminense</title>
+    <desc lang="pt">São Paulo e Fluminense jogam pela 35ª rodada do Segundo Turno do Campeonato Brasileirão.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617208_epg.jpg" />
   </programme>
-  <programme start="20261202020000 -0300" stop="20261202023000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Chapecoense x Cruzeiro</title>
-    <desc lang="pt">Chapecoense e Cruzeiro jogam a rodada de ida da Oitavas de Final da Copa do Brasil, na Arena Condá, em Chapecó (SC).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001486451_epg.jpg" />
-  </programme>
-  <programme start="20261202023000 -0300" stop="20261202030000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Athletico-PR x Remo</title>
-    <desc lang="pt">Athletico-PR e Remo jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, na Arena da Baixada, em Curitiba (PR).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617196_epg.jpg" />
+  <programme start="20261202020000 -0300" stop="20261202030000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S82 E336</episode-num>
   </programme>
   <programme start="20261202030000 -0300" stop="20261202033000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Bragantino x Vasco</title>
-    <desc lang="pt">Bragantino e Vasco jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617198_epg.jpg" />
+    <title lang="pt">VT - Coritiba x Flamengo</title>
+    <desc lang="pt">Coritiba e Flamengo jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Couto Pereira, em Curitiba (PR).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625417_epg.jpg" />
   </programme>
   <programme start="20261202033000 -0300" stop="20261202040000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Fluminense x Mirassol</title>
-    <desc lang="pt">Aqui o Brasileirão tem coisa pra caramba! Tem a melhor qualidade com o 4K, tem o Aquecimento com o melhor pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos no melhor horário!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001389192_epg.jpg" />
+    <title lang="pt">VT - Chapecoense x Palmeiras</title>
+    <desc lang="pt">Chapecoense e Palmeiras jogam pela 37ª rodada do Segundo Turno do Brasileirão, na Arena Condá, em Chapecó (SC).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629259_epg.jpg" />
   </programme>
   <programme start="20261202040000 -0300" stop="20261202043000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Internacional x Vitória</title>
-    <desc lang="pt">Internacional e Vitória jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, no Beira-Rio, em Porto Alegre (RS).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617204_epg.jpg" />
+    <title lang="pt">VT - São Paulo x Remo</title>
+    <desc lang="pt">São Paulo e Remo jogam pela 37ª rodada do Segundo Turno do Campeonato Brasileirão, no Morumbis, em São Paulo (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001621349_epg.jpg" />
   </programme>
   <programme start="20261202043000 -0300" stop="20261202050000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Santos x Grêmio</title>
-    <desc lang="pt">Santos e Grêmio jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617207_epg.jpg" />
+    <title lang="pt">VT - Fluminense x Cruzeiro</title>
+    <desc lang="pt">Fluminense e Cruzeiro jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Maracanã, no Rio de Janeiro (RJ).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627127_epg.jpg" />
   </programme>
   <programme start="20261202050000 -0300" stop="20261202053000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Chapecoense x Palmeiras</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000468532_epg.jpg" />
+    <title lang="pt">VT - Botafogo x Bahia</title>
+    <desc lang="pt">Botafogo e Bahia jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Nilton Santos, no Rio de Janeiro (RJ).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627125_epg.jpg" />
   </programme>
-  <programme start="20261202053000 -0300" stop="20261202063000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">Giro da Rodada</title>
-    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
-    <episode-num system="onscreen">S85 E336</episode-num>
+  <programme start="20261202053000 -0300" stop="20261202060000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Atlético-MG x Vasco</title>
+    <desc lang="pt">Atlético-MG e Vasco jogam pela 37ª rodada do Segundo Turno do Brasileirão, na Arena MRV, em Belo Horizonte (MG).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627126_epg.jpg" />
+  </programme>
+  <programme start="20261202060000 -0300" stop="20261202063000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Vitória x Santos</title>
+    <desc lang="pt">Vitória e Santos jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Manoel Barradas, em Salvador (BA).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627129_epg.jpg" />
   </programme>
   <programme start="20261202063000 -0300" stop="20261202070000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Palmeiras x Flamengo</title>
-    <desc lang="pt">Palmeiras e Flamengo jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, no Nubank Parque, em São Paulo (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617205_epg.jpg" />
+    <title lang="pt">VT - Internacional x Bragantino</title>
+    <desc lang="pt">Internacional e Bragantino jogam a rodada de ida da Semifinal da Copa do Brasil Feminina, no Beira-Rio, em Porto Alegre (RS).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001594515_epg.jpg" />
   </programme>
   <programme start="20261202070000 -0300" stop="20261202073000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Bahia x Coritiba</title>
-    <desc lang="pt">Bahia e Coritiba jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, na Arena Fonte Nova, em Salvador (BA).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617197_epg.jpg" />
+    <title lang="pt">VT - Mirassol x Athletico-PR</title>
+    <desc lang="pt">Mirassol e Athletico-PR jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Maião, em Mirassol (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625418_epg.jpg" />
   </programme>
-  <programme start="20261202073000 -0300" stop="20261202080000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Chapecoense x Cruzeiro</title>
-    <desc lang="pt">Chapecoense e Cruzeiro jogam a rodada de ida da Oitavas de Final da Copa do Brasil, na Arena Condá, em Chapecó (SC).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001486451_epg.jpg" />
-  </programme>
-  <programme start="20261202080000 -0300" stop="20261202083000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Athletico-PR x Remo</title>
-    <desc lang="pt">Athletico-PR e Remo jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, na Arena da Baixada, em Curitiba (PR).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617196_epg.jpg" />
+  <programme start="20261202073000 -0300" stop="20261202083000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S87 E336</episode-num>
   </programme>
   <programme start="20261202083000 -0300" stop="20261202090000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Bragantino x Vasco</title>
-    <desc lang="pt">Bragantino e Vasco jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617198_epg.jpg" />
+    <title lang="pt">VT - Coritiba x Flamengo</title>
+    <desc lang="pt">Coritiba e Flamengo jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Couto Pereira, em Curitiba (PR).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625417_epg.jpg" />
   </programme>
   <programme start="20261202090000 -0300" stop="20261202093000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Fluminense x Mirassol</title>
-    <desc lang="pt">Aqui o Brasileirão tem coisa pra caramba! Tem a melhor qualidade com o 4K, tem o Aquecimento com o melhor pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos no melhor horário!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001389192_epg.jpg" />
+    <title lang="pt">VT - Chapecoense x Palmeiras</title>
+    <desc lang="pt">Chapecoense e Palmeiras jogam pela 37ª rodada do Segundo Turno do Brasileirão, na Arena Condá, em Chapecó (SC).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629259_epg.jpg" />
   </programme>
   <programme start="20261202093000 -0300" stop="20261202100000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Internacional x Vitória</title>
-    <desc lang="pt">Internacional e Vitória jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, no Beira-Rio, em Porto Alegre (RS).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617204_epg.jpg" />
+    <title lang="pt">VT - São Paulo x Remo</title>
+    <desc lang="pt">São Paulo e Remo jogam pela 37ª rodada do Segundo Turno do Campeonato Brasileirão, no Morumbis, em São Paulo (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001621349_epg.jpg" />
   </programme>
   <programme start="20261202100000 -0300" stop="20261202103000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Santos x Grêmio</title>
-    <desc lang="pt">Santos e Grêmio jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617207_epg.jpg" />
+    <title lang="pt">VT - Fluminense x Cruzeiro</title>
+    <desc lang="pt">Fluminense e Cruzeiro jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Maracanã, no Rio de Janeiro (RJ).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627127_epg.jpg" />
   </programme>
-  <programme start="20261202103000 -0300" stop="20261202113000 -0300" channel="PREMIERE CLUBES HD">
+  <programme start="20261202103000 -0300" stop="20261202110000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Botafogo x Bahia</title>
+    <desc lang="pt">Botafogo e Bahia jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Nilton Santos, no Rio de Janeiro (RJ).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627125_epg.jpg" />
+  </programme>
+  <programme start="20261202110000 -0300" stop="20261202113000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Atlético-MG x Vasco</title>
+    <desc lang="pt">Atlético-MG e Vasco jogam pela 37ª rodada do Segundo Turno do Brasileirão, na Arena MRV, em Belo Horizonte (MG).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627126_epg.jpg" />
+  </programme>
+  <programme start="20261202113000 -0300" stop="20261202120000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Vitória x Santos</title>
+    <desc lang="pt">Vitória e Santos jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Manoel Barradas, em Salvador (BA).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627129_epg.jpg" />
+  </programme>
+  <programme start="20261202120000 -0300" stop="20261202123000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Internacional x Bragantino</title>
+    <desc lang="pt">Internacional e Bragantino jogam a rodada de ida da Semifinal da Copa do Brasil Feminina, no Beira-Rio, em Porto Alegre (RS).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001594515_epg.jpg" />
+  </programme>
+  <programme start="20261202123000 -0300" stop="20261202130000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Mirassol x Athletico-PR</title>
+    <desc lang="pt">Mirassol e Athletico-PR jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Maião, em Mirassol (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625418_epg.jpg" />
+  </programme>
+  <programme start="20261202130000 -0300" stop="20261202140000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">Giro da Rodada</title>
     <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
-    <episode-num system="onscreen">S80 E336</episode-num>
+    <episode-num system="onscreen">S83 E336</episode-num>
   </programme>
-  <programme start="20261202113000 -0300" stop="20261202120000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Chapecoense x Palmeiras</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000468532_epg.jpg" />
-  </programme>
-  <programme start="20261202120000 -0300" stop="20261202123000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Palmeiras x Flamengo</title>
-    <desc lang="pt">Palmeiras e Flamengo jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, no Nubank Parque, em São Paulo (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617205_epg.jpg" />
-  </programme>
-  <programme start="20261202123000 -0300" stop="20261202130000 -0300" channel="PREMIERE CLUBES HD">
+  <programme start="20261202140000 -0300" stop="20261202143000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Bahia x Coritiba</title>
     <desc lang="pt">Bahia e Coritiba jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, na Arena Fonte Nova, em Salvador (BA).</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617197_epg.jpg" />
   </programme>
-  <programme start="20261202130000 -0300" stop="20261202133000 -0300" channel="PREMIERE CLUBES HD">
+  <programme start="20261202143000 -0300" stop="20261202150000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Chapecoense x Cruzeiro</title>
     <desc lang="pt">Chapecoense e Cruzeiro jogam a rodada de ida da Oitavas de Final da Copa do Brasil, na Arena Condá, em Chapecó (SC).</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001486451_epg.jpg" />
   </programme>
-  <programme start="20261202133000 -0300" stop="20261202140000 -0300" channel="PREMIERE CLUBES HD">
+  <programme start="20261202150000 -0300" stop="20261202153000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Athletico-PR x Remo</title>
     <desc lang="pt">Athletico-PR e Remo jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, na Arena da Baixada, em Curitiba (PR).</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617196_epg.jpg" />
   </programme>
-  <programme start="20261202140000 -0300" stop="20261202143000 -0300" channel="PREMIERE CLUBES HD">
+  <programme start="20261202153000 -0300" stop="20261202160000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Bragantino x Vasco</title>
     <desc lang="pt">Bragantino e Vasco jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617198_epg.jpg" />
   </programme>
-  <programme start="20261202143000 -0300" stop="20261202150000 -0300" channel="PREMIERE CLUBES HD">
+  <programme start="20261202160000 -0300" stop="20261202163000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Fluminense x Mirassol</title>
     <desc lang="pt">Aqui o Brasileirão tem coisa pra caramba! Tem a melhor qualidade com o 4K, tem o Aquecimento com o melhor pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos no melhor horário!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001389192_epg.jpg" />
   </programme>
-  <programme start="20261202150000 -0300" stop="20261202153000 -0300" channel="PREMIERE CLUBES HD">
+  <programme start="20261202163000 -0300" stop="20261202170000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Internacional x Vitória</title>
     <desc lang="pt">Internacional e Vitória jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, no Beira-Rio, em Porto Alegre (RS).</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617204_epg.jpg" />
   </programme>
-  <programme start="20261202153000 -0300" stop="20261202160000 -0300" channel="PREMIERE CLUBES HD">
+  <programme start="20261202170000 -0300" stop="20261202173000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Santos x Grêmio</title>
     <desc lang="pt">Santos e Grêmio jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617207_epg.jpg" />
   </programme>
-  <programme start="20261202160000 -0300" stop="20261202170000 -0300" channel="PREMIERE CLUBES HD">
+  <programme start="20261202173000 -0300" stop="20261202180000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Atlético-MG x Corinthians</title>
+    <desc lang="pt">Atlético-MG e Corinthians jogam pela 36ª rodada do Segundo Turno do Brasileirão, na Arena MRV, em Belo Horizonte (MG).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625416_epg.jpg" />
+  </programme>
+  <programme start="20261202180000 -0300" stop="20261202190000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">Giro da Rodada</title>
     <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
-    <episode-num system="onscreen">S86 E336</episode-num>
+    <episode-num system="onscreen">S88 E336</episode-num>
   </programme>
-  <programme start="20261202170000 -0300" stop="20261202173000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Chapecoense x Palmeiras</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000468532_epg.jpg" />
+  <programme start="20261202190000 -0300" stop="20261202193000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Coritiba x Santos</title>
+    <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001618265_epg.jpg" />
   </programme>
-  <programme start="20261202173000 -0300" stop="20261202180000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Palmeiras x Flamengo</title>
-    <desc lang="pt">Palmeiras e Flamengo jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, no Nubank Parque, em São Paulo (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617205_epg.jpg" />
+  <programme start="20261202193000 -0300" stop="20261202200000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Remo x Chapecoense</title>
+    <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001611195_epg.jpg" />
   </programme>
-  <programme start="20261202180000 -0300" stop="20261202190000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Atlético-MG x Corinthians</title>
-    <desc lang="pt">Reveja partidas históricas do seu esporte favorito!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001325062_epg.jpg" />
+  <programme start="20261202200000 -0300" stop="20261202203000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">VT - Coritiba x Santos</title>
+    <desc lang="pt">Aqui no Brasileirão tem coisa pra caramba! Tem a qualidade em 4K, tem o Aquecimento com muito pré-jogo e tem o Super Brasileirão de Sábado com os melhores jogos!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001618265_epg.jpg" />
   </programme>
-  <programme start="20261202190000 -0300" stop="20261202200000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">Programação do Canal</title>
-    <desc lang="pt">Sinopse não Disponível.</desc>
+  <programme start="20261202203000 -0300" stop="20261202213000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">Pré-Hora: Flamengo x Chapecoense - Ao Vivo</title>
+    <desc lang="pt">Flamengo e Chapecoense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Maracanã, no Rio de Janeiro (RJ).</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
-  <programme start="20261202200000 -0300" stop="20261202221000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">Programação do Canal</title>
-    <desc lang="pt">Sinopse não Disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
-  </programme>
-  <programme start="20261202221000 -0300" stop="20261202224000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Bahia x Coritiba</title>
-    <desc lang="pt">Bahia e Coritiba jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, na Arena Fonte Nova, em Salvador (BA).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617197_epg.jpg" />
-  </programme>
-  <programme start="20261202224000 -0300" stop="20261202231000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Chapecoense x Cruzeiro</title>
-    <desc lang="pt">Chapecoense e Cruzeiro jogam a rodada de ida da Oitavas de Final da Copa do Brasil, na Arena Condá, em Chapecó (SC).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001486451_epg.jpg" />
-  </programme>
-  <programme start="20261202231000 -0300" stop="20261202234000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Athletico-PR x Remo</title>
-    <desc lang="pt">Athletico-PR e Remo jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, na Arena da Baixada, em Curitiba (PR).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617196_epg.jpg" />
+  <programme start="20261202213000 -0300" stop="20261202234000 -0300" channel="PREMIERE CLUBES HD">
+    <title lang="pt">Flamengo x Chapecoense - Ao Vivo</title>
+    <desc lang="pt">Flamengo e Chapecoense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Maracanã, no Rio de Janeiro (RJ).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001626377_epg.jpg" />
   </programme>
   <programme start="20261202234000 -0300" stop="20261203001000 -0300" channel="PREMIERE CLUBES HD">
-    <title lang="pt">VT - Bragantino x Vasco</title>
-    <desc lang="pt">Bragantino e Vasco jogam pela 36ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617198_epg.jpg" />
+    <title lang="pt">VT - Botafogo x Bahia</title>
+    <desc lang="pt">Botafogo e Bahia jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Nilton Santos, no Rio de Janeiro (RJ).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627125_epg.jpg" />
   </programme>
   <programme start="20261203001000 -0300" stop="20261203004000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Fluminense x Mirassol</title>
@@ -5334,121 +5336,121 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617198_epg.jpg" />
   </programme>
   <programme start="20261201000000 -0300" stop="20261201020000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261201020000 -0300" stop="20261201040000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261201040000 -0300" stop="20261201060000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261201060000 -0300" stop="20261201080000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261201080000 -0300" stop="20261201100000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261201100000 -0300" stop="20261201120000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261201120000 -0300" stop="20261201140000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261201140000 -0300" stop="20261201160000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261201160000 -0300" stop="20261201180000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261201180000 -0300" stop="20261201200000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261201200000 -0300" stop="20261201220000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261201220000 -0300" stop="20261202000000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Dia 02/12 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261202000000 -0300" stop="20261202020000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Hoje a partir das 21:30 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261202020000 -0300" stop="20261202040000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Hoje a partir das 21:30 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261202040000 -0300" stop="20261202060000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Hoje a partir das 21:30 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261202060000 -0300" stop="20261202080000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Hoje a partir das 21:30 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261202080000 -0300" stop="20261202100000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Hoje a partir das 21:30 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261202100000 -0300" stop="20261202120000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Hoje a partir das 21:30 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261202120000 -0300" stop="20261202140000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Hoje a partir das 21:30 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261202140000 -0300" stop="20261202160000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Hoje a partir das 21:30 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
   <programme start="20261202160000 -0300" stop="20261202180000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+    <title lang="pt">Hoje a partir das 21:30 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
-  <programme start="20261202180000 -0300" stop="20261202190000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  <programme start="20261202180000 -0300" stop="20261202213000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Hoje a partir das 21:30 - Bragantino x Fluminense</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
   </programme>
-  <programme start="20261202190000 -0300" stop="20261202220000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  <programme start="20261202213000 -0300" stop="20261202234000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Bragantino x Fluminense - Ao Vivo</title>
+    <desc lang="pt">Bragantino e Fluminense jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001626389_epg.jpg" />
   </programme>
-  <programme start="20261202220000 -0300" stop="20261203000000 -0300" channel="PREMIERE 2 HD">
+  <programme start="20261202234000 -0300" stop="20261203000000 -0300" channel="PREMIERE 2 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
@@ -5866,7 +5868,7 @@
   <programme start="20261202213000 -0300" stop="20261202234000 -0300" channel="PREMIERE 3 HD">
     <title lang="pt">Palmeiras x Coritiba - Ao Vivo</title>
     <desc lang="pt">Palmeiras e Coritiba jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Nubank Parque, em São Paulo (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001626386_epg.jpg" />
   </programme>
   <programme start="20261202234000 -0300" stop="20261203000000 -0300" channel="PREMIERE 3 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
@@ -6286,7 +6288,7 @@
   <programme start="20261202213000 -0300" stop="20261202234000 -0300" channel="PREMIERE 4 HD">
     <title lang="pt">Grêmio x Mirassol - Ao Vivo</title>
     <desc lang="pt">Grêmio e Mirassol jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, na Arena do Grêmio, em Porto Alegre (RS).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001626395_epg.jpg" />
   </programme>
   <programme start="20261202234000 -0300" stop="20261203000000 -0300" channel="PREMIERE 4 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
@@ -7126,7 +7128,7 @@
   <programme start="20261202213000 -0300" stop="20261202234000 -0300" channel="PREMIERE 6 HD">
     <title lang="pt">Remo x Corinthians - Ao Vivo</title>
     <desc lang="pt">Remo e Corinthians jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Mangueirão, em Belém (PA).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001626404_epg.jpg" />
   </programme>
   <programme start="20261202234000 -0300" stop="20261203000000 -0300" channel="PREMIERE 6 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
@@ -7546,7 +7548,7 @@
   <programme start="20261202213000 -0300" stop="20261202234000 -0300" channel="PREMIERE 7 HD">
     <title lang="pt">Bahia x Atlético-MG - Ao Vivo</title>
     <desc lang="pt">Bahia e Atlético-MG jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, na Arena Fonte Nova, em Salvador (BA).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000596750_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001626401_epg.jpg" />
   </programme>
   <programme start="20261202234000 -0300" stop="20261203000000 -0300" channel="PREMIERE 7 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
