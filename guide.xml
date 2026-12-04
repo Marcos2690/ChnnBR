@@ -1,5 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <tv generator-info-name="WebGrab+Plus/w MDB &amp; REX Postprocess -- version  V5.6.0.0 -- Jan van Straaten" generator-info-url="http://www.webgrabplus.com">
+  <channel id="BAND SPORTS HD">
+    <display-name lang="pt">BAND SPORTS HD</display-name>
+    <icon src="https://www.clarotvmais.com.br/img/channels/band_sports.png" />
+    <url>http://www.clarotvmais.com.br</url>
+  </channel>
   <channel id="ESPN">
     <display-name lang="pt">ESPN</display-name>
     <icon src="https://www.clarotvmais.com.br/img/channels/espn.png" />
@@ -115,6 +120,963 @@
     <icon src="https://www.clarotvmais.com.br/img/channels/tnt.png" />
     <url>http://www.clarotvmais.com.br</url>
   </channel>
+  <programme start="20261203233000 -0300" stop="20261204001500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Mundo PBR</title>
+    <desc lang="pt">Atração semanal dedicada ao universo da Professional Bull Riders (PBR), focada em trazer os melhores momentos, matérias especiais e destaques da montaria em touros no Brasil e no mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118078_epg.jpg" />
+    <episode-num system="onscreen">S23 E337</episode-num>
+  </programme>
+  <programme start="20261204001500 -0300" stop="20261204003000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Africa Eco Racing</title>
+    <desc lang="pt">Prepare-se para a Africa Eco Race, o lendário rali que se mantém fiel ao espírito original do Dakar. Um desafio de 6.000 km pelos desertos e dunas de Marrocos, Mauritânia e Senegal, com chegada ao mítico Lac Rose, em Dakar.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001463403_epg.jpg" />
+  </programme>
+  <programme start="20261204003000 -0300" stop="20261204004500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S80 E338</episode-num>
+  </programme>
+  <programme start="20261204004500 -0300" stop="20261204010000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Vila Bandsports</title>
+    <desc lang="pt">Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os atletas enfrentam.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115615_epg.jpg" />
+    <episode-num system="onscreen">S80 E338</episode-num>
+  </programme>
+  <programme start="20261204010000 -0300" stop="20261204020000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Esporte Total - Ao Vivo</title>
+    <desc lang="pt">Alô, alô! Agora você também pode acompanhar o Esporte Total aqui na tela do BandSports! A madrugada promete com as últimas notícias do esporte com Fernando Fernandes.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000101200_epg.jpg" />
+    <episode-num system="onscreen">S81 E338</episode-num>
+  </programme>
+  <programme start="20261204020000 -0300" stop="20261204033000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Encontro de Craques</title>
+    <desc lang="pt">Encontro de Craques traz o que há de melhor no esporte de forma irreverente e descontraída. Acompanhe aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106425_epg.jpg" />
+    <episode-num system="onscreen">S82 E338</episode-num>
+  </programme>
+  <programme start="20261204033000 -0300" stop="20261204043000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S83 E338</episode-num>
+  </programme>
+  <programme start="20261204043000 -0300" stop="20261204060000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">NDU: Fecap x PUC Final Handebol Feminino - VT</title>
+    <desc lang="pt">O NDU (Novo Desposto Universitário) é maior torneio universitário da América Latina.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001620394_epg.jpg" />
+  </programme>
+  <programme start="20261204060000 -0300" stop="20261204073000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Encontro de Craques</title>
+    <desc lang="pt">Encontro de Craques traz o que há de melhor no esporte de forma irreverente e descontraída. Acompanhe aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106425_epg.jpg" />
+    <episode-num system="onscreen">S86 E338</episode-num>
+  </programme>
+  <programme start="20261204073000 -0300" stop="20261204083000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S87 E338</episode-num>
+  </programme>
+  <programme start="20261204083000 -0300" stop="20261204090000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bandsports News - Ao Vivo</title>
+    <desc lang="pt">Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000074915_epg.jpg" />
+    <episode-num system="onscreen">S88 E338</episode-num>
+  </programme>
+  <programme start="20261204090000 -0300" stop="20261204091500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S89 E338</episode-num>
+  </programme>
+  <programme start="20261204091500 -0300" stop="20261204093000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Africa Eco Racing</title>
+    <desc lang="pt">Prepare-se para a Africa Eco Race, o lendário rali que se mantém fiel ao espírito original do Dakar. Um desafio de 6.000 km pelos desertos e dunas de Marrocos, Mauritânia e Senegal, com chegada ao mítico Lac Rose, em Dakar.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001463403_epg.jpg" />
+  </programme>
+  <programme start="20261204093000 -0300" stop="20261204094000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Vila Bandsports</title>
+    <desc lang="pt">Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os atletas enfrentam.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115615_epg.jpg" />
+    <episode-num system="onscreen">S89 E338</episode-num>
+  </programme>
+  <programme start="20261204094000 -0300" stop="20261204120000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Al-Khaleej x Al-Ittihad - Ao Vivo</title>
+    <desc lang="pt">O BandSports vai transmitir a temporada 2026/2027 da Liga Saudita. O campeonato contará com 36 rodadas. O principal torneio da Arábia Saudita contará com estrelas como Cristiano Ronaldo, Karim Benzema, Sadio Mané, entre outros.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628440_epg.jpg" />
+  </programme>
+  <programme start="20261204120000 -0300" stop="20261204140000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">G4 - Ao Vivo</title>
+    <desc lang="pt">Mesa-redonda com um quarteto para lá de afiado. Nossos apresentadores vão debater e provocar o torcedor de futebol com muita elegância e equilíbrio.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000105578_epg.jpg" />
+    <episode-num system="onscreen">S12 E338</episode-num>
+  </programme>
+  <programme start="20261204140000 -0300" stop="20261204160000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Sala do Esporte - Ao Vivo</title>
+    <desc lang="pt">Veja tudo o que aconteceu em rodadas esportivas mundo afora, de maneira descontraída e bem-humorada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000090555_epg.jpg" />
+    <episode-num system="onscreen">S84 E338</episode-num>
+  </programme>
+  <programme start="20261204160000 -0300" stop="20261204164500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Mundo PBR</title>
+    <desc lang="pt">Atração semanal dedicada ao universo da Professional Bull Riders (PBR), focada em trazer os melhores momentos, matérias especiais e destaques da montaria em touros no Brasil e no mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118078_epg.jpg" />
+    <episode-num system="onscreen">S16 E338</episode-num>
+  </programme>
+  <programme start="20261204164500 -0300" stop="20261204170000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Vila Bandsports</title>
+    <desc lang="pt">Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os atletas enfrentam.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115615_epg.jpg" />
+    <episode-num system="onscreen">S86 E338</episode-num>
+  </programme>
+  <programme start="20261204170000 -0300" stop="20261204180000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Resenha Rádio Bandeirantes - Ao Vivo</title>
+    <desc lang="pt">Noticiário esportivo leve e descontraído. A corneta não para, a zueira é livre e a interação com o ouvinte apimenta ainda mais os debates.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119647_epg.jpg" />
+    <episode-num system="onscreen">S87 E338</episode-num>
+  </programme>
+  <programme start="20261204180000 -0300" stop="20261204200000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bola Rolando - Ao Vivo</title>
+    <desc lang="pt">De segunda a sexta o Bola Rolando esquenta o debate com todos os detalhes do futebol nacional e internacional. Um time de especialistas que vai deixar você por dentro das principais notícias da semana!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072040_epg.jpg" />
+    <episode-num system="onscreen">S88 E338</episode-num>
+  </programme>
+  <programme start="20261204200000 -0300" stop="20261204204500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Mundo PBR</title>
+    <desc lang="pt">Atração semanal dedicada ao universo da Professional Bull Riders (PBR), focada em trazer os melhores momentos, matérias especiais e destaques da montaria em touros no Brasil e no mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118078_epg.jpg" />
+    <episode-num system="onscreen">S20 E338</episode-num>
+  </programme>
+  <programme start="20261204204500 -0300" stop="20261204210000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Vila Bandsports</title>
+    <desc lang="pt">Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os atletas enfrentam.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115615_epg.jpg" />
+    <episode-num system="onscreen">S80 E338</episode-num>
+  </programme>
+  <programme start="20261204210000 -0300" stop="20261204220000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo - Ao Vivo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S81 E338</episode-num>
+  </programme>
+  <programme start="20261204220000 -0300" stop="20261204223000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Inside Sailing</title>
+    <desc lang="pt">A Inside Sailing apresenta o coração da vela, desde a essência da elegância e prestígio dos super iates, até a resistência das regatas offshore, o mundo difícil e físico das regatas e os extremos do kit...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001398728_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261204223000 -0300" stop="20261204230000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Golf Brasil</title>
+    <desc lang="pt">No The Golf Brasil você encontra o melhor dos torneios e dicas do golfe.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112149_epg.jpg" />
+    <episode-num system="onscreen">S82 E338</episode-num>
+  </programme>
+  <programme start="20261204230000 -0300" stop="20261205003000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">VT - Atlético Piauiense x Chapecoense</title>
+    <desc lang="pt">O Atlético Piauiense venceu a Chapecoense de virada por 2 a 1 fora de casa, no Sesc Chapecó e agora jogando em seus domínios espera conseguir a classificação para a grande final.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628449_epg.jpg" />
+  </programme>
+  <programme start="20261205003000 -0300" stop="20261205004500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S80 E339</episode-num>
+  </programme>
+  <programme start="20261205004500 -0300" stop="20261205010000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Africa Eco Racing</title>
+    <desc lang="pt">Prepare-se para a Africa Eco Race, o lendário rali que se mantém fiel ao espírito original do Dakar. Um desafio de 6.000 km pelos desertos e dunas de Marrocos, Mauritânia e Senegal, com chegada ao mítico Lac Rose, em Dakar.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001463403_epg.jpg" />
+  </programme>
+  <programme start="20261205010000 -0300" stop="20261205020000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Esporte Total - Ao Vivo</title>
+    <desc lang="pt">Alô, alô! Agora você também pode acompanhar o Esporte Total aqui na tela do BandSports! A madrugada promete com as últimas notícias do esporte com Fernando Fernandes.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000101200_epg.jpg" />
+    <episode-num system="onscreen">S81 E339</episode-num>
+  </programme>
+  <programme start="20261205020000 -0300" stop="20261205040000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">SFT Combat</title>
+    <desc lang="pt">O SFT é a principal organização de MMA no Brasil, com eventos ao vivo mensais e trazendo lutadores de todos os lugares do Brasil.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000086605_epg.jpg" />
+    <episode-num system="onscreen">S2 E339</episode-num>
+  </programme>
+  <programme start="20261205040000 -0300" stop="20261205050000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">BWF Telecatch</title>
+    <desc lang="pt">A Brazilian Wrestling Federation - BWF realiza o evento Catchmania e você acompanha aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000111878_epg.jpg" />
+    <episode-num system="onscreen">S4 E339</episode-num>
+  </programme>
+  <programme start="20261205050000 -0300" stop="20261205053000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Golf Brasil</title>
+    <desc lang="pt">No The Golf Brasil você encontra o melhor dos torneios e dicas do golfe.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112149_epg.jpg" />
+    <episode-num system="onscreen">S85 E339</episode-num>
+  </programme>
+  <programme start="20261205053000 -0300" stop="20261205060000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Outdoor Sports Show</title>
+    <desc lang="pt">Eventos de Esportes Radicais. Esportes abordados: Triatlo, Esqui, Snowboarding, Escalada, Kitesurfing, Ciclismo, Windsurf, Downhill Mountain Biking, Esportes de rua e Parapente.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000086972_epg.jpg" />
+    <episode-num system="onscreen">S5 E339</episode-num>
+  </programme>
+  <programme start="20261205060000 -0300" stop="20261205073000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Supermotor</title>
+    <desc lang="pt">O jornalista Celso Miranda reúne um time de especialistas para passar a limpo tudo que acontece nas pistas, no mundo dos motores.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000081802_epg.jpg" />
+    <episode-num system="onscreen">S86 E339</episode-num>
+  </programme>
+  <programme start="20261205073000 -0300" stop="20261205083000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Fórmula Band</title>
+    <desc lang="pt">O programa Fórmula Band traz toda a emoção do automobilismo, com análises, debates e bastidores exclusivos dos principais campeonatos, como F1, Stock Car e mais.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001253709_epg.jpg" />
+  </programme>
+  <programme start="20261205083000 -0300" stop="20261205093000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Esporte Total</title>
+    <desc lang="pt">Um resumo das últimas rodadas do futebol brasileiro e internacional e tudo sobre as modalidades esportivas ao redor do mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000101200_epg.jpg" />
+    <episode-num system="onscreen">S88 E339</episode-num>
+  </programme>
+  <programme start="20261205093000 -0300" stop="20261205113000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Amistoso Natal Sem Fome: Amigos do Narciso x Amigos do Gabigol - VT</title>
+    <desc lang="pt">O jogo beneficente promovido por Narciso e Gabigol será realizado na próxima quinta-feira, na Vila Belmiro, às 19h30.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628451_epg.jpg" />
+  </programme>
+  <programme start="20261205113000 -0300" stop="20261205133000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Zenit x Baltika - Ao Vivo</title>
+    <desc lang="pt">O Torneio da principal liga de futebol profissional da Rússia, a Rosískaya Futbólnaya Premier-League segue aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628456_epg.jpg" />
+  </programme>
+  <programme start="20261205133000 -0300" stop="20261205153000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">VT - Al-Khaleej x Al-Ittihad</title>
+    <desc lang="pt">O BandSports vai transmitir a temporada 2026/2027 da Liga Saudita. O campeonato contará com 36 rodadas. O principal torneio da Arábia Saudita contará com estrelas como Cristiano Ronaldo, Karim Benzema, Sadio Mané, entre outros.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628441_epg.jpg" />
+  </programme>
+  <programme start="20261205153000 -0300" stop="20261205160000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Golf Brasil</title>
+    <desc lang="pt">No The Golf Brasil você encontra o melhor dos torneios e dicas do golfe.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112149_epg.jpg" />
+    <episode-num system="onscreen">S85 E339</episode-num>
+  </programme>
+  <programme start="20261205160000 -0300" stop="20261205173000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">VT - Atlético Piauiense x Chapecoense</title>
+    <desc lang="pt">O Atlético Piauiense venceu a Chapecoense de virada por 2 a 1 fora de casa, no Sesc Chapecó e agora jogando em seus domínios espera conseguir a classificação para a grande final.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628449_epg.jpg" />
+  </programme>
+  <programme start="20261205173000 -0300" stop="20261205190000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">VT - Taboão x Stein Cascavel</title>
+    <desc lang="pt">As meninas do Taboão enfrentam o Stein Cascavel pela partida de ida da grande final da Liga Feminina de Futsal.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001620391_epg.jpg" />
+  </programme>
+  <programme start="20261205190000 -0300" stop="20261205203000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Stein Cascavel x Taboão - Ao Vivo</title>
+    <desc lang="pt">As meninas do Stein Cascavel entrentam o Taboão pela partida de volta da grande final da Liga Feminina de Futsal.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628461_epg.jpg" />
+  </programme>
+  <programme start="20261205203000 -0300" stop="20261205204500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Vila Bandsports</title>
+    <desc lang="pt">Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os atletas enfrentam.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115615_epg.jpg" />
+    <episode-num system="onscreen">S80 E339</episode-num>
+  </programme>
+  <programme start="20261205204500 -0300" stop="20261205214500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Donos da Bola</title>
+    <desc lang="pt">Programa de debate sobre futebol comandado pelo craque Neto e que conta com a presença de convidados especiais.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000083297_epg.jpg" />
+    <episode-num system="onscreen">S20 E339</episode-num>
+  </programme>
+  <programme start="20261205214500 -0300" stop="20261206000000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">VT - Boca Juniors x Platense</title>
+    <desc lang="pt">O BandSports traz para você a grande final da Copa Argentina entre o gigante Boca Juniors e Platense.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628439_epg.jpg" />
+  </programme>
+  <programme start="20261206000000 -0300" stop="20261206004500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Mundo PBR</title>
+    <desc lang="pt">Atração semanal dedicada ao universo da Professional Bull Riders (PBR), focada em trazer os melhores momentos, matérias especiais e destaques da montaria em touros no Brasil e no mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118078_epg.jpg" />
+  </programme>
+  <programme start="20261206004500 -0300" stop="20261206024500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Amistoso Natal Sem Fome: Amigos do Narciso x Amigos do Gabigol - VT</title>
+    <desc lang="pt">O jogo beneficente promovido por Narciso e Gabigol será realizado na próxima quinta-feira, na Vila Belmiro, às 19h30.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628451_epg.jpg" />
+  </programme>
+  <programme start="20261206024500 -0300" stop="20261206033000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Mundo PBR</title>
+    <desc lang="pt">Atração semanal dedicada ao universo da Professional Bull Riders (PBR), focada em trazer os melhores momentos, matérias especiais e destaques da montaria em touros no Brasil e no mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118078_epg.jpg" />
+    <episode-num system="onscreen">S2 E340</episode-num>
+  </programme>
+  <programme start="20261206033000 -0300" stop="20261206040000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Outdoor Sports Show</title>
+    <desc lang="pt">Eventos de Esportes Radicais. Esportes abordados: Triatlo, Esqui, Snowboarding, Escalada, Kitesurfing, Ciclismo, Windsurf, Downhill Mountain Biking, Esportes de rua e Parapente.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000086972_epg.jpg" />
+    <episode-num system="onscreen">S3 E340</episode-num>
+  </programme>
+  <programme start="20261206040000 -0300" stop="20261206060000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Maratona de Valencia - Ao Vivo</title>
+    <desc lang="pt">Valência é sede de um evento anual que reúne corredores de elite de todo o mundo em corridas de longa distância, servindo como porta de entrada para os competidores que têm Paris como meta.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001062303_epg.jpg" />
+  </programme>
+  <programme start="20261206060000 -0300" stop="20261206064500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Maratona de Valencia - Ao Vivo</title>
+    <desc lang="pt">Valência é sede de um evento anual que reúne corredores de elite de todo o mundo em corridas de longa distância, servindo como porta de entrada para os competidores que têm Paris como meta.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001062303_epg.jpg" />
+  </programme>
+  <programme start="20261206064500 -0300" stop="20261206070000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Vila Bandsports</title>
+    <desc lang="pt">Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os atletas enfrentam.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115615_epg.jpg" />
+    <episode-num system="onscreen">S86 E340</episode-num>
+  </programme>
+  <programme start="20261206070000 -0300" stop="20261206073000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Golf Brasil</title>
+    <desc lang="pt">No The Golf Brasil você encontra o melhor dos torneios e dicas do golfe.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112149_epg.jpg" />
+    <episode-num system="onscreen">S87 E340</episode-num>
+  </programme>
+  <programme start="20261206073000 -0300" stop="20261206074500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S87 E340</episode-num>
+  </programme>
+  <programme start="20261206074500 -0300" stop="20261206093000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">VT - Zenit x Baltika</title>
+    <desc lang="pt">O Torneio da principal liga de futebol profissional da Rússia, a Rosískaya Futbólnaya Premier-League segue aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628457_epg.jpg" />
+  </programme>
+  <programme start="20261206093000 -0300" stop="20261206110000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Yamalube R3 Cup: 6ª Etapa Goiânia (Super Final) - Ao Vivo</title>
+    <desc lang="pt">Ano a ano, corrida a corrida, a Yamalube R3 Cup disputada no Brasil segue batendo recordes e se firmando como a principal categoria a formar novos pilotos no país.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000110508_epg.jpg" />
+    <episode-num system="onscreen">S9 E340</episode-num>
+  </programme>
+  <programme start="20261206110000 -0300" stop="20261206130000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Spartak Moscou x Dinamo Moscou - Ao Vivo</title>
+    <desc lang="pt">Torneio da principal liga de futebol profissional da Rússia, a Rosískaya Futbólnaya Premier-League.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628454_epg.jpg" />
+  </programme>
+  <programme start="20261206130000 -0300" stop="20261206133000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Golf Brasil</title>
+    <desc lang="pt">No The Golf Brasil você encontra o melhor dos torneios e dicas do golfe.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112149_epg.jpg" />
+    <episode-num system="onscreen">S83 E340</episode-num>
+  </programme>
+  <programme start="20261206133000 -0300" stop="20261206150000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Moto 1000 GP: 8ª Etapa Goiânia-GO - Ao Vivo</title>
+    <desc lang="pt">Sinta a adrenalina de perto e viva a emoção das melhores corridas de motovelocidade do Brasil e da América Latina.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000111944_epg.jpg" />
+    <episode-num system="onscreen">S13 E340</episode-num>
+  </programme>
+  <programme start="20261206150000 -0300" stop="20261206160000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">TCR South America: 10ª Etapa El Pinar-URU: Corrida 1 - VT</title>
+    <desc lang="pt">A terceira temporada do TCR South America têm casa nova para as transmissões televisivas em 2026. As corridas passam a ser todas transmitidas pelo BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000107818_epg.jpg" />
+    <episode-num system="onscreen">S15 E340</episode-num>
+  </programme>
+  <programme start="20261206160000 -0300" stop="20261206170000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Padel Pro League: Miami: Final Feminina - VT</title>
+    <desc lang="pt">A PPL (Pro Padel League) realiza a final masculina de padel que reúne os melhores jogadores do mundo e você acompanha com exclusividade aqui no Bandsports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628442_epg.jpg" />
+  </programme>
+  <programme start="20261206170000 -0300" stop="20261206180000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Padel Pro League: Miami: Final Masculina - VT</title>
+    <desc lang="pt">A PPL (Pro Padel League) realiza a final masculina de padel que reúne os melhores jogadores do mundo e você acompanha com exclusividade aqui no Bandsports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628443_epg.jpg" />
+  </programme>
+  <programme start="20261206180000 -0300" stop="20261206190000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Esporte Agora - Ao Vivo</title>
+    <desc lang="pt">Isabella Ayami e Thais Baffini atualizam as principais notícias do universo esportivo. O programa sempre trará os fatos mais quentes do dia, além de muita resenha e análises, mas sem enrolação.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000105565_epg.jpg" />
+    <episode-num system="onscreen">S88 E340</episode-num>
+  </programme>
+  <programme start="20261206190000 -0300" stop="20261206203000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Campeonato Brasileiro de Futsal</title>
+    <desc lang="pt">Torneio dos principais clubes de futsal do Brasil.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001502132_epg.jpg" />
+  </programme>
+  <programme start="20261206203000 -0300" stop="20261206213000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Fórmula Truck: 9ª Etapa Santa Cruz do Sul-RS - VT</title>
+    <desc lang="pt">A Fórmula Truck desembarca em Santa Cruz do Sul-RS para um fim de semana histórico. O Autódromo Internacional de Santa Cruz do Sul recebe a Grande Final.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628459_epg.jpg" />
+  </programme>
+  <programme start="20261206213000 -0300" stop="20261206223000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">TCR South America: 10ª Etapa El Pinar-URU: Corrida 2 - VT</title>
+    <desc lang="pt">A terceira temporada do TCR South America têm casa nova para as transmissões televisivas em 2026. As corridas passam a ser todas transmitidas pelo BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000107818_epg.jpg" />
+    <episode-num system="onscreen">S21 E340</episode-num>
+  </programme>
+  <programme start="20261206223000 -0300" stop="20261207001500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Pro Tour STU Rio de Janeiro: Finais Park Feminino e Masculino - VT</title>
+    <desc lang="pt">O melhor do skate, o tempo todo. BandSports, aqui o esporte está em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628466_epg.jpg" />
+  </programme>
+  <programme start="20261207001500 -0300" stop="20261207020000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">VT - Spartak Moscou x Dinamo Moscou</title>
+    <desc lang="pt">Torneio da principal liga de futebol profissional da Rússia, a Rosískaya Futbólnaya Premier-League.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628455_epg.jpg" />
+  </programme>
+  <programme start="20261207020000 -0300" stop="20261207030000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Papo de Paddock</title>
+    <desc lang="pt">Um programa de entrevistas que oferece uma visão única e privilegiada do mundo das corridas. Combinando análise técnica aprofundada e curiosidades fascinantes.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001209288_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261207030000 -0300" stop="20261207050000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">SFT Combat</title>
+    <desc lang="pt">O SFT é a principal organização de MMA no Brasil, com eventos ao vivo mensais e trazendo lutadores de todos os lugares do Brasil.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000086605_epg.jpg" />
+    <episode-num system="onscreen">S3 E341</episode-num>
+  </programme>
+  <programme start="20261207050000 -0300" stop="20261207060000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">BWF Telecatch</title>
+    <desc lang="pt">A Brazilian Wrestling Federation - BWF realiza o evento Catchmania e você acompanha aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000111878_epg.jpg" />
+    <episode-num system="onscreen">S5 E341</episode-num>
+  </programme>
+  <programme start="20261207060000 -0300" stop="20261207070000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Doc. Bandsports Especial: Juary</title>
+    <desc lang="pt">O BandSports apresente esse documentário especial em homenagem ao eterno menino da Vila, Juary Jorge dos Santos Filho, que faleceu aos 67 anos.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000087504_epg.jpg" />
+    <episode-num system="onscreen">S6 E341</episode-num>
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261207070000 -0300" stop="20261207083000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Sail GP: Etapa Abu Dhabi: Dia 2 - VT</title>
+    <desc lang="pt">SailGP é uma competição internacional de vela que apresenta catamarãs F50 de alto desempenho, onde as equipes competem em uma temporada de vários Grandes Prêmios em todo o mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000108437_epg.jpg" />
+    <episode-num system="onscreen">S7 E341</episode-num>
+  </programme>
+  <programme start="20261207083000 -0300" stop="20261207090000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bandsports News - Ao Vivo</title>
+    <desc lang="pt">Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000074915_epg.jpg" />
+    <episode-num system="onscreen">S88 E341</episode-num>
+  </programme>
+  <programme start="20261207090000 -0300" stop="20261207091500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S89 E341</episode-num>
+  </programme>
+  <programme start="20261207091500 -0300" stop="20261207104500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Tempo Técnico</title>
+    <desc lang="pt">Comandado por Elia Junior, o Tempo Técnico terá na bancada os comentaristas Jorge Nicola e Sálvio Spínola. O programa foca em análises táticas, debates e entrevistas com os principais técnicos do futebol brasileiro.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114132_epg.jpg" />
+    <episode-num system="onscreen">S89 E341</episode-num>
+  </programme>
+  <programme start="20261207104500 -0300" stop="20261207111500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Outdoor Sports Show</title>
+    <desc lang="pt">Eventos de Esportes Radicais. Esportes abordados: Triatlo, Esqui, Snowboarding, Escalada, Kitesurfing, Ciclismo, Windsurf, Downhill Mountain Biking, Esportes de rua e Parapente.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000086972_epg.jpg" />
+    <episode-num system="onscreen">S10 E341</episode-num>
+  </programme>
+  <programme start="20261207111500 -0300" stop="20261207113000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S81 E341</episode-num>
+  </programme>
+  <programme start="20261207113000 -0300" stop="20261207120000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bandsports News</title>
+    <desc lang="pt">Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000074915_epg.jpg" />
+    <episode-num system="onscreen">S81 E341</episode-num>
+  </programme>
+  <programme start="20261207120000 -0300" stop="20261207140000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">G4 - Ao Vivo</title>
+    <desc lang="pt">Mesa-redonda com um quarteto para lá de afiado. Nossos apresentadores vão debater e provocar o torcedor de futebol com muita elegância e equilíbrio.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000105578_epg.jpg" />
+    <episode-num system="onscreen">S12 E341</episode-num>
+  </programme>
+  <programme start="20261207140000 -0300" stop="20261207160000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Sala do Esporte - Ao Vivo</title>
+    <desc lang="pt">Veja tudo o que aconteceu em rodadas esportivas mundo afora, de maneira descontraída e bem-humorada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000090555_epg.jpg" />
+    <episode-num system="onscreen">S84 E341</episode-num>
+  </programme>
+  <programme start="20261207160000 -0300" stop="20261207164500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Mundo PBR</title>
+    <desc lang="pt">Atração semanal dedicada ao universo da Professional Bull Riders (PBR), focada em trazer os melhores momentos, matérias especiais e destaques da montaria em touros no Brasil e no mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118078_epg.jpg" />
+    <episode-num system="onscreen">S16 E341</episode-num>
+  </programme>
+  <programme start="20261207164500 -0300" stop="20261207170000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Vila Bandsports</title>
+    <desc lang="pt">Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os atletas enfrentam.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115615_epg.jpg" />
+    <episode-num system="onscreen">S86 E341</episode-num>
+  </programme>
+  <programme start="20261207170000 -0300" stop="20261207180000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Resenha Rádio Bandeirantes - Ao Vivo</title>
+    <desc lang="pt">Noticiário esportivo leve e descontraído. A corneta não para, a zueira é livre e a interação com o ouvinte apimenta ainda mais os debates.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119647_epg.jpg" />
+    <episode-num system="onscreen">S87 E341</episode-num>
+  </programme>
+  <programme start="20261207180000 -0300" stop="20261207200000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bola Rolando - Ao Vivo</title>
+    <desc lang="pt">De segunda a sexta o Bola Rolando esquenta o debate com todos os detalhes do futebol nacional e internacional. Um time de especialistas que vai deixar você por dentro das principais notícias da semana!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072040_epg.jpg" />
+    <episode-num system="onscreen">S88 E341</episode-num>
+  </programme>
+  <programme start="20261207200000 -0300" stop="20261207221500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Prêmio Sou do Esporte - Ao Vivo</title>
+    <desc lang="pt">O Prêmio nasceu para reconhecer atletas, gestores, dirigentes, organizações, projetos, patrocinadores e profissionais que fazem do esporte uma força de desenvolvimento, inclusão, integridade e inspiração para o p...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000976484_epg.jpg" />
+  </programme>
+  <programme start="20261207221500 -0300" stop="20261207231500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo - Ao Vivo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S82 E341</episode-num>
+  </programme>
+  <programme start="20261207231500 -0300" stop="20261208004500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Tempo Técnico</title>
+    <desc lang="pt">Comandado por Elia Junior, o Tempo Técnico terá na bancada os comentaristas Jorge Nicola e Sálvio Spínola. O programa foca em análises táticas, debates e entrevistas com os principais técnicos do futebol brasileiro.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114132_epg.jpg" />
+    <episode-num system="onscreen">S83 E341</episode-num>
+  </programme>
+  <programme start="20261208004500 -0300" stop="20261208010000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S80 E342</episode-num>
+  </programme>
+  <programme start="20261208010000 -0300" stop="20261208020000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Esporte Total - Ao Vivo</title>
+    <desc lang="pt">Alô, alô! Agora você também pode acompanhar o Esporte Total aqui na tela do BandSports! A madrugada promete com as últimas notícias do esporte com Fernando Fernandes.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000101200_epg.jpg" />
+    <episode-num system="onscreen">S81 E342</episode-num>
+  </programme>
+  <programme start="20261208020000 -0300" stop="20261208030000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S82 E342</episode-num>
+  </programme>
+  <programme start="20261208030000 -0300" stop="20261208051500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Prêmio Sou do Esporte</title>
+    <desc lang="pt">O Prêmio Sou do Esporte é o maior prêmio da América Latina e envolve modalidades olímpicas, paralímpicas, não olímpicas e o futebol, tendo sempre, ao final, uma homenagem especial de um grande ícone do ...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000894422_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261208051500 -0300" stop="20261208053000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Vila Bandsports</title>
+    <desc lang="pt">Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os atletas enfrentam.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115615_epg.jpg" />
+    <episode-num system="onscreen">S85 E342</episode-num>
+  </programme>
+  <programme start="20261208053000 -0300" stop="20261208060000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Outdoor Sports Show</title>
+    <desc lang="pt">Eventos de Esportes Radicais. Esportes abordados: Triatlo, Esqui, Snowboarding, Escalada, Kitesurfing, Ciclismo, Windsurf, Downhill Mountain Biking, Esportes de rua e Parapente.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000086972_epg.jpg" />
+    <episode-num system="onscreen">S5 E342</episode-num>
+  </programme>
+  <programme start="20261208060000 -0300" stop="20261208073000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">VT - Taboão x Stein Cascavel</title>
+    <desc lang="pt">As meninas do Taboão enfrentam o Stein Cascavel pela partida de ida da grande final da Liga Feminina de Futsal.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001620391_epg.jpg" />
+  </programme>
+  <programme start="20261208073000 -0300" stop="20261208083000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S87 E342</episode-num>
+  </programme>
+  <programme start="20261208083000 -0300" stop="20261208090000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bandsports News - Ao Vivo</title>
+    <desc lang="pt">Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000074915_epg.jpg" />
+    <episode-num system="onscreen">S88 E342</episode-num>
+  </programme>
+  <programme start="20261208090000 -0300" stop="20261208091500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S89 E342</episode-num>
+  </programme>
+  <programme start="20261208091500 -0300" stop="20261208101500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Esporte Total</title>
+    <desc lang="pt">Um resumo das últimas rodadas do futebol brasileiro e internacional e tudo sobre as modalidades esportivas ao redor do mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000101200_epg.jpg" />
+    <episode-num system="onscreen">S89 E342</episode-num>
+  </programme>
+  <programme start="20261208101500 -0300" stop="20261208104500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Gearing Up</title>
+    <desc lang="pt">Tudo sobre as competições mais eletrizantes do universo dos esportes a motor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001394776_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261208104500 -0300" stop="20261208111500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Inside Sailing</title>
+    <desc lang="pt">A Inside Sailing apresenta o coração da vela, desde a essência da elegância e prestígio dos super iates, até a resistência das regatas offshore, o mundo difícil e físico das regatas e os extremos do kit...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001398728_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261208111500 -0300" stop="20261208113000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S81 E342</episode-num>
+  </programme>
+  <programme start="20261208113000 -0300" stop="20261208120000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bandsports News</title>
+    <desc lang="pt">Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000074915_epg.jpg" />
+    <episode-num system="onscreen">S81 E342</episode-num>
+  </programme>
+  <programme start="20261208120000 -0300" stop="20261208140000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Programação Band Sports</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000599880_epg.jpg" />
+  </programme>
+  <programme start="20261208140000 -0300" stop="20261208160000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Sala do Esporte - Ao Vivo</title>
+    <desc lang="pt">Veja tudo o que aconteceu em rodadas esportivas mundo afora, de maneira descontraída e bem-humorada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000090555_epg.jpg" />
+    <episode-num system="onscreen">S84 E342</episode-num>
+  </programme>
+  <programme start="20261208160000 -0300" stop="20261208163000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Golf Brasil</title>
+    <desc lang="pt">No The Golf Brasil você encontra o melhor dos torneios e dicas do golfe.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112149_epg.jpg" />
+    <episode-num system="onscreen">S86 E342</episode-num>
+  </programme>
+  <programme start="20261208163000 -0300" stop="20261208170000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Inside Sailing</title>
+    <desc lang="pt">A Inside Sailing apresenta o coração da vela, desde a essência da elegância e prestígio dos super iates, até a resistência das regatas offshore, o mundo difícil e físico das regatas e os extremos do kit...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001398728_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261208170000 -0300" stop="20261208180000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Resenha Rádio Bandeirantes - Ao Vivo</title>
+    <desc lang="pt">Noticiário esportivo leve e descontraído. A corneta não para, a zueira é livre e a interação com o ouvinte apimenta ainda mais os debates.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119647_epg.jpg" />
+    <episode-num system="onscreen">S87 E342</episode-num>
+  </programme>
+  <programme start="20261208180000 -0300" stop="20261208190000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bola Rolando - Ao Vivo</title>
+    <desc lang="pt">De segunda a sexta o Bola Rolando esquenta o debate com todos os detalhes do futebol nacional e internacional. Um time de especialistas que vai deixar você por dentro das principais notícias da semana!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072040_epg.jpg" />
+    <episode-num system="onscreen">S88 E342</episode-num>
+  </programme>
+  <programme start="20261208190000 -0300" stop="20261208204500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Programação Band Sports</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000599880_epg.jpg" />
+  </programme>
+  <programme start="20261208204500 -0300" stop="20261208210000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S80 E342</episode-num>
+  </programme>
+  <programme start="20261208210000 -0300" stop="20261208223000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Programação Band Sports</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000599880_epg.jpg" />
+  </programme>
+  <programme start="20261208223000 -0300" stop="20261208233000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo - Ao Vivo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S82 E342</episode-num>
+  </programme>
+  <programme start="20261208233000 -0300" stop="20261209003000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Papo de Paddock</title>
+    <desc lang="pt">Um programa de entrevistas que oferece uma visão única e privilegiada do mundo das corridas. Combinando análise técnica aprofundada e curiosidades fascinantes.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001209288_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261209003000 -0300" stop="20261209004500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S80 E343</episode-num>
+  </programme>
+  <programme start="20261209004500 -0300" stop="20261209011500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Golf Brasil</title>
+    <desc lang="pt">No The Golf Brasil você encontra o melhor dos torneios e dicas do golfe.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112149_epg.jpg" />
+    <episode-num system="onscreen">S80 E343</episode-num>
+  </programme>
+  <programme start="20261209011500 -0300" stop="20261209020000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Esporte Total - Ao Vivo</title>
+    <desc lang="pt">Alô, alô! Agora você também pode acompanhar o Esporte Total aqui na tela do BandSports! A madrugada promete com as últimas notícias do esporte com Fernando Fernandes.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000101200_epg.jpg" />
+    <episode-num system="onscreen">S81 E343</episode-num>
+  </programme>
+  <programme start="20261209020000 -0300" stop="20261209030000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S82 E343</episode-num>
+  </programme>
+  <programme start="20261209030000 -0300" stop="20261209040000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Papo de Paddock</title>
+    <desc lang="pt">Um programa de entrevistas que oferece uma visão única e privilegiada do mundo das corridas. Combinando análise técnica aprofundada e curiosidades fascinantes.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001209288_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261209040000 -0300" stop="20261209043000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Gearing Up</title>
+    <desc lang="pt">Tudo sobre as competições mais eletrizantes do universo dos esportes a motor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001394776_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261209043000 -0300" stop="20261209060000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">VT - Atlético Piauiense x Chapecoense</title>
+    <desc lang="pt">O Atlético Piauiense venceu a Chapecoense de virada por 2 a 1 fora de casa, no Sesc Chapecó e agora jogando em seus domínios espera conseguir a classificação para a grande final.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628449_epg.jpg" />
+  </programme>
+  <programme start="20261209060000 -0300" stop="20261209073000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">VT - Traipu x Fazenda Futsal</title>
+    <desc lang="pt">A maior competição nacional de futsal, organizada pela Confederação Brasileira de Futebol de Salão (CBFS). Clubes renomados do futsal e do futebol brasileiro.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628453_epg.jpg" />
+  </programme>
+  <programme start="20261209073000 -0300" stop="20261209083000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S87 E343</episode-num>
+  </programme>
+  <programme start="20261209083000 -0300" stop="20261209090000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bandsports News - Ao Vivo</title>
+    <desc lang="pt">Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000074915_epg.jpg" />
+    <episode-num system="onscreen">S88 E343</episode-num>
+  </programme>
+  <programme start="20261209090000 -0300" stop="20261209091500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S89 E343</episode-num>
+  </programme>
+  <programme start="20261209091500 -0300" stop="20261209100000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Esporte Total</title>
+    <desc lang="pt">Um resumo das últimas rodadas do futebol brasileiro e internacional e tudo sobre as modalidades esportivas ao redor do mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000101200_epg.jpg" />
+    <episode-num system="onscreen">S89 E343</episode-num>
+  </programme>
+  <programme start="20261209100000 -0300" stop="20261209104500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Mundo PBR</title>
+    <desc lang="pt">Atração semanal dedicada ao universo da Professional Bull Riders (PBR), focada em trazer os melhores momentos, matérias especiais e destaques da montaria em touros no Brasil e no mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118078_epg.jpg" />
+    <episode-num system="onscreen">S10 E343</episode-num>
+  </programme>
+  <programme start="20261209104500 -0300" stop="20261209111500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Golf Brasil</title>
+    <desc lang="pt">No The Golf Brasil você encontra o melhor dos torneios e dicas do golfe.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112149_epg.jpg" />
+    <episode-num system="onscreen">S80 E343</episode-num>
+  </programme>
+  <programme start="20261209111500 -0300" stop="20261209113000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S81 E343</episode-num>
+  </programme>
+  <programme start="20261209113000 -0300" stop="20261209120000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bandsports News</title>
+    <desc lang="pt">Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000074915_epg.jpg" />
+    <episode-num system="onscreen">S81 E343</episode-num>
+  </programme>
+  <programme start="20261209120000 -0300" stop="20261209140000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Programação Band Sports</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000599880_epg.jpg" />
+  </programme>
+  <programme start="20261209140000 -0300" stop="20261209160000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Sala do Esporte - Ao Vivo</title>
+    <desc lang="pt">Veja tudo o que aconteceu em rodadas esportivas mundo afora, de maneira descontraída e bem-humorada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000090555_epg.jpg" />
+    <episode-num system="onscreen">S84 E343</episode-num>
+  </programme>
+  <programme start="20261209160000 -0300" stop="20261209170000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Donos da Bola</title>
+    <desc lang="pt">Programa de debate sobre futebol comandado pelo craque Neto e que conta com a presença de convidados especiais.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000083297_epg.jpg" />
+    <episode-num system="onscreen">S16 E343</episode-num>
+  </programme>
+  <programme start="20261209170000 -0300" stop="20261209180000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Resenha Rádio Bandeirantes - Ao Vivo</title>
+    <desc lang="pt">Noticiário esportivo leve e descontraído. A corneta não para, a zueira é livre e a interação com o ouvinte apimenta ainda mais os debates.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119647_epg.jpg" />
+    <episode-num system="onscreen">S87 E343</episode-num>
+  </programme>
+  <programme start="20261209180000 -0300" stop="20261209200000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bola Rolando - Ao Vivo</title>
+    <desc lang="pt">De segunda a sexta o Bola Rolando esquenta o debate com todos os detalhes do futebol nacional e internacional. Um time de especialistas que vai deixar você por dentro das principais notícias da semana!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072040_epg.jpg" />
+    <episode-num system="onscreen">S88 E343</episode-num>
+  </programme>
+  <programme start="20261209200000 -0300" stop="20261209223000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Programação Band Sports</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000599880_epg.jpg" />
+  </programme>
+  <programme start="20261209223000 -0300" stop="20261209233000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Supermotor - Ao Vivo</title>
+    <desc lang="pt">O jornalista Celso Miranda reúne um time de especialistas para passar a limpo tudo que acontece nas pistas, no mundo dos motores.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000081802_epg.jpg" />
+    <episode-num system="onscreen">S82 E343</episode-num>
+  </programme>
+  <programme start="20261209233000 -0300" stop="20261210010000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo - Ao Vivo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S83 E343</episode-num>
+  </programme>
+  <programme start="20261210010000 -0300" stop="20261210020000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Esporte Total - Ao Vivo</title>
+    <desc lang="pt">Alô, alô! Agora você também pode acompanhar o Esporte Total aqui na tela do BandSports! A madrugada promete com as últimas notícias do esporte com Fernando Fernandes.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000101200_epg.jpg" />
+    <episode-num system="onscreen">S81 E344</episode-num>
+  </programme>
+  <programme start="20261210020000 -0300" stop="20261210033000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Supermotor</title>
+    <desc lang="pt">O jornalista Celso Miranda reúne um time de especialistas para passar a limpo tudo que acontece nas pistas, no mundo dos motores.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000081802_epg.jpg" />
+    <episode-num system="onscreen">S82 E344</episode-num>
+  </programme>
+  <programme start="20261210033000 -0300" stop="20261210050000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S83 E344</episode-num>
+  </programme>
+  <programme start="20261210050000 -0300" stop="20261210054500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Mundo PBR</title>
+    <desc lang="pt">Atração semanal dedicada ao universo da Professional Bull Riders (PBR), focada em trazer os melhores momentos, matérias especiais e destaques da montaria em touros no Brasil e no mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118078_epg.jpg" />
+    <episode-num system="onscreen">S5 E344</episode-num>
+  </programme>
+  <programme start="20261210054500 -0300" stop="20261210060000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Vila Bandsports</title>
+    <desc lang="pt">Em Vila BandSports, Álvaro José receberá convidados para fazer entrevistas e trazer bastidores, além de várias curiosidades envolvendo a busca por medalhas e os desafios que os atletas enfrentam.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115615_epg.jpg" />
+    <episode-num system="onscreen">S85 E344</episode-num>
+  </programme>
+  <programme start="20261210060000 -0300" stop="20261210073000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Supermotor</title>
+    <desc lang="pt">O jornalista Celso Miranda reúne um time de especialistas para passar a limpo tudo que acontece nas pistas, no mundo dos motores.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000081802_epg.jpg" />
+    <episode-num system="onscreen">S86 E344</episode-num>
+  </programme>
+  <programme start="20261210073000 -0300" stop="20261210083000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Depois do Jogo</title>
+    <desc lang="pt">Após a bola rolar na rodada, entra em campo o Depois do Jogo. Gols, entrevistas pós jogos, personagens. Os destaques do nosso futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000075221_epg.jpg" />
+    <episode-num system="onscreen">S87 E344</episode-num>
+  </programme>
+  <programme start="20261210083000 -0300" stop="20261210090000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bandsports News - Ao Vivo</title>
+    <desc lang="pt">Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000074915_epg.jpg" />
+    <episode-num system="onscreen">S88 E344</episode-num>
+  </programme>
+  <programme start="20261210090000 -0300" stop="20261210091500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S89 E344</episode-num>
+  </programme>
+  <programme start="20261210091500 -0300" stop="20261210101500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Esporte Total</title>
+    <desc lang="pt">Um resumo das últimas rodadas do futebol brasileiro e internacional e tudo sobre as modalidades esportivas ao redor do mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000101200_epg.jpg" />
+    <episode-num system="onscreen">S89 E344</episode-num>
+  </programme>
+  <programme start="20261210101500 -0300" stop="20261210111500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Papo de Paddock</title>
+    <desc lang="pt">Um programa de entrevistas que oferece uma visão única e privilegiada do mundo das corridas. Combinando análise técnica aprofundada e curiosidades fascinantes.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001209288_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261210111500 -0300" stop="20261210113000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Oléé</title>
+    <desc lang="pt">Programa comandado por Beetto Saad pra falar da gestão do futebol, sempre com grandes convidados para dividir experiências de como comandar o esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106426_epg.jpg" />
+    <episode-num system="onscreen">S81 E344</episode-num>
+  </programme>
+  <programme start="20261210113000 -0300" stop="20261210120000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bandsports News</title>
+    <desc lang="pt">Acompanhe as notícias esportivas mais relevantes no Brasil e no mundo só aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000074915_epg.jpg" />
+    <episode-num system="onscreen">S81 E344</episode-num>
+  </programme>
+  <programme start="20261210120000 -0300" stop="20261210141500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Programação Band Sports</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000599880_epg.jpg" />
+  </programme>
+  <programme start="20261210141500 -0300" stop="20261210163000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Programação Band Sports</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000599880_epg.jpg" />
+  </programme>
+  <programme start="20261210163000 -0300" stop="20261210170000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Outdoor Sports Show</title>
+    <desc lang="pt">Eventos de Esportes Radicais. Esportes abordados: Triatlo, Esqui, Snowboarding, Escalada, Kitesurfing, Ciclismo, Windsurf, Downhill Mountain Biking, Esportes de rua e Parapente.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000086972_epg.jpg" />
+    <episode-num system="onscreen">S16 E344</episode-num>
+  </programme>
+  <programme start="20261210170000 -0300" stop="20261210180000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Resenha Rádio Bandeirantes - Ao Vivo</title>
+    <desc lang="pt">Noticiário esportivo leve e descontraído. A corneta não para, a zueira é livre e a interação com o ouvinte apimenta ainda mais os debates.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119647_epg.jpg" />
+    <episode-num system="onscreen">S87 E344</episode-num>
+  </programme>
+  <programme start="20261210180000 -0300" stop="20261210193000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Bola Rolando - Ao Vivo</title>
+    <desc lang="pt">De segunda a sexta o Bola Rolando esquenta o debate com todos os detalhes do futebol nacional e internacional. Um time de especialistas que vai deixar você por dentro das principais notícias da semana!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072040_epg.jpg" />
+    <episode-num system="onscreen">S88 E344</episode-num>
+  </programme>
+  <programme start="20261210193000 -0300" stop="20261210213000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Programação Band Sports</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000599880_epg.jpg" />
+  </programme>
+  <programme start="20261210213000 -0300" stop="20261210220000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">The Golf Brasil</title>
+    <desc lang="pt">No The Golf Brasil você encontra o melhor dos torneios e dicas do golfe.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000112149_epg.jpg" />
+    <episode-num system="onscreen">S81 E344</episode-num>
+  </programme>
+  <programme start="20261210220000 -0300" stop="20261210233000 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Encontro de Craques</title>
+    <desc lang="pt">Encontro de Craques traz o que há de melhor no esporte de forma irreverente e descontraída. Acompanhe aqui no BandSports.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000106425_epg.jpg" />
+    <episode-num system="onscreen">S82 E344</episode-num>
+  </programme>
+  <programme start="20261210233000 -0300" stop="20261211001500 -0300" channel="BAND SPORTS HD">
+    <title lang="pt">Mundo PBR</title>
+    <desc lang="pt">Atração semanal dedicada ao universo da Professional Bull Riders (PBR), focada em trazer os melhores momentos, matérias especiais e destaques da montaria em touros no Brasil e no mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118078_epg.jpg" />
+    <episode-num system="onscreen">S23 E344</episode-num>
+  </programme>
   <programme start="20261204000000 -0300" stop="20261204020000 -0300" channel="ESPN">
     <title lang="pt">Bola de Prata</title>
     <desc lang="pt">Os melhores jogadores do Campeonato Brasileiro vão passar pelo Tapete Verde do Bola de Prata. Além das estrelas do futebol, artistas e cantores vão estra no Tapete Verde, programa que mostra a chegada dos premiados.</desc>
