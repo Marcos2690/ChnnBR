@@ -84,7 +84,6 @@
     <display-name lang="pt">SPORTV 3</display-name>
     <icon src="https://www.clarotvmais.com.br/img/channels/sportv_3.png" />
     <icon src="https://www.clarotvmais.com.br/img/channels/sportv.png" />
-    <icon src="https://www.clarotvmais.com.br/img/channels/sportv.png" />
     <url>http://www.clarotvmais.com.br</url>
   </channel>
   <channel id="SPORTV 2">
@@ -1752,17 +1751,6 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000077279_epg.jpg" />
     <episode-num system="onscreen">S83 E348</episode-num>
   </programme>
-  <programme start="20261207210000 -0300" stop="20261207220000 -0300" channel="ESPN 2">
-    <title lang="pt">ESPN League - Ao Vivo</title>
-    <desc lang="pt">Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082279_epg.jpg" />
-    <episode-num system="onscreen">S21 E341</episode-num>
-  </programme>
-  <programme start="20261207220000 -0300" stop="20261207221500 -0300" channel="ESPN 2">
-    <title lang="pt">NFL - Ao Vivo</title>
-    <desc lang="pt">Abertura das transmissões do futebol americano. Confira as últimas notícias e as análises do jogo que vem a seguir.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000034583_epg.jpg" />
-  </programme>
   <programme start="20261207221500 -0300" stop="20261208011500 -0300" channel="ESPN 2">
     <title lang="pt">NFL: Dallas Cowboys x Seattle Seahawks - Ao Vivo</title>
     <desc lang="pt">Touchdowns, lançaments e tackles impactantes, jogadas acrobáticas que ficam para a história. A elite do futebol americano compete temporada após temporada em busca do Troféu Vince Lombardi.</desc>
@@ -2356,6 +2344,96 @@
     <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
     <episode-num system="onscreen">S83 E347</episode-num>
+  </programme>
+  <programme start="20261214003000 -0300" stop="20261214030000 -0300" channel="ESPN 2">
+    <title lang="pt">VT - NFL: Houston Texans x Washington Commanders</title>
+    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631107_epg.jpg" />
+  </programme>
+  <programme start="20261214030000 -0300" stop="20261214040000 -0300" channel="ESPN 2">
+    <title lang="pt">Heisman Trophy Ceremony</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119784_epg.jpg" />
+    <episode-num system="onscreen">S83 E348</episode-num>
+  </programme>
+  <programme start="20261214040000 -0300" stop="20261214060000 -0300" channel="ESPN 2">
+    <title lang="pt">VT - Estados Unidos x Jamaica</title>
+    <desc lang="pt">A melhor programação de futebol está nos canais ESPN. Acompanhe, durante toda a temporada, partidas amistosas entre equipes do mundo inteiro.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631076_epg.jpg" />
+  </programme>
+  <programme start="20261214060000 -0300" stop="20261214070000 -0300" channel="ESPN 2">
+    <title lang="pt">Sportscenter</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S86 E348</episode-num>
+  </programme>
+  <programme start="20261214070000 -0300" stop="20261214080000 -0300" channel="ESPN 2">
+    <title lang="pt">Sportscenter</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S87 E348</episode-num>
+  </programme>
+  <programme start="20261214080000 -0300" stop="20261214090000 -0300" channel="ESPN 2">
+    <title lang="pt">Resenha</title>
+    <desc lang="pt">Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000077279_epg.jpg" />
+    <episode-num system="onscreen">S88 E348</episode-num>
+  </programme>
+  <programme start="20261214090000 -0300" stop="20261214113000 -0300" channel="ESPN 2">
+    <title lang="pt">VT - NFL: Los Angeles Rams x San Francisco 49ers</title>
+    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631112_epg.jpg" />
+  </programme>
+  <programme start="20261214113000 -0300" stop="20261214133000 -0300" channel="ESPN 2">
+    <title lang="pt">VT - Manchester City x Chelsea</title>
+    <desc lang="pt">Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630981_epg.jpg" />
+  </programme>
+  <programme start="20261214133000 -0300" stop="20261214153000 -0300" channel="ESPN 2">
+    <title lang="pt">Sportscenter</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S83 E348</episode-num>
+  </programme>
+  <programme start="20261214153000 -0300" stop="20261214173000 -0300" channel="ESPN 2">
+    <title lang="pt">VT - Tênis: Next Gen ATP Finals</title>
+    <desc lang="pt">O ATP Masters 1000 é a mais importante série do tênis masculino depois dos quatro Grand Slams. Os principais tenistas do mundo se enfrentam em nove torneios ao longo do ano na Europa, Ásia e América do Norte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001249343_epg.jpg" />
+  </programme>
+  <programme start="20261214173000 -0300" stop="20261214180000 -0300" channel="ESPN 2">
+    <title lang="pt">NBA Action</title>
+    <desc lang="pt">Notícias e destaques da liga de basquete mais importante do planeta. Os jogadores, as partidas e tudo o que você precisa saber sobre o mundo da NBA.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000096600_epg.jpg" />
+    <episode-num system="onscreen">S17 E348</episode-num>
+  </programme>
+  <programme start="20261214180000 -0300" stop="20261214200000 -0300" channel="ESPN 2">
+    <title lang="pt">O.J.: Made in America</title>
+    <desc lang="pt">A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus personagens.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000597557_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261214200000 -0300" stop="20261214210000 -0300" channel="ESPN 2">
+    <title lang="pt">VT - NFL: Houston Texans x Washington Commanders</title>
+    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631107_epg.jpg" />
+  </programme>
+  <programme start="20261214210000 -0300" stop="20261214220000 -0300" channel="ESPN 2">
+    <title lang="pt">ESPN League - Ao Vivo</title>
+    <desc lang="pt">Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082279_epg.jpg" />
+    <episode-num system="onscreen">S21 E348</episode-num>
+  </programme>
+  <programme start="20261214220000 -0300" stop="20261214221500 -0300" channel="ESPN 2">
+    <title lang="pt">NFL - Ao Vivo</title>
+    <desc lang="pt">Abertura das transmissões do futebol americano. Confira as últimas notícias e as análises do jogo que vem a seguir.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000034583_epg.jpg" />
+  </programme>
+  <programme start="20261214221500 -0300" stop="20261215011500 -0300" channel="ESPN 2">
+    <title lang="pt">NFL: Pittsburgh Steelers x Jacksonville Jaguars - Ao Vivo</title>
+    <desc lang="pt">Touchdowns, lançaments e tackles impactantes, jogadas acrobáticas que ficam para a história. A elite do futebol americano compete temporada após temporada em busca do Troféu Vince Lombardi.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631139_epg.jpg" />
   </programme>
   <programme start="20261207221500 -0300" stop="20261208011500 -0300" channel="ESPN 3">
     <title lang="pt">NFL: Dallas Cowboys x Seattle Seahawks - Ao Vivo</title>
@@ -3685,11 +3763,6 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000096600_epg.jpg" />
     <episode-num system="onscreen">S23 E348</episode-num>
   </programme>
-  <programme start="20261207210000 -0300" stop="20261207230000 -0300" channel="ESPN 5">
-    <title lang="pt">VT - Alemanha x Peru</title>
-    <desc lang="pt">Alemanha e Peru jogam no Campeonato Amistoso Feminino, no São Januário, no Rio de Janeiro (RJ).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625989_epg.jpg" />
-  </programme>
   <programme start="20261207230000 -0300" stop="20261208003000 -0300" channel="ESPN 5">
     <title lang="pt">Mundo F</title>
     <desc lang="pt">Tudo que gira em torno do universo do futebol internacional. Grandes temas, clubes e personagens ganham holofotes e são tratados com uma linguagem contemporânea e jovem.</desc>
@@ -4205,83 +4278,185 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000073187_epg.jpg" />
     <episode-num system="onscreen">S83 E347</episode-num>
   </programme>
-  <programme start="20261207220000 -0300" stop="20261208003000 -0300" channel="GE TV HD">
-    <title lang="pt">Panela Sportv - Ao Vivo</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117357_epg.jpg" />
-    <episode-num system="onscreen">S82 E341</episode-num>
+  <programme start="20261214003000 -0300" stop="20261214023000 -0300" channel="ESPN 5">
+    <title lang="pt">VT - Fenerbahce x Trabzonspor</title>
+    <desc lang="pt">Torcidas apaixonadas e estádios vibrantes. O futebol turco é famoso pela garra, os grandes duelos e jogadores que dão tudo de si.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630964_epg.jpg" />
   </programme>
-  <programme start="20261208003000 -0300" stop="20261208023000 -0300" channel="GE TV HD">
+  <programme start="20261214023000 -0300" stop="20261214050000 -0300" channel="ESPN 5">
+    <title lang="pt">VT - NFL: Houston Texans x Washington Commanders</title>
+    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631107_epg.jpg" />
+  </programme>
+  <programme start="20261214050000 -0300" stop="20261214053000 -0300" channel="ESPN 5">
+    <title lang="pt">Inside Serie A</title>
+    <desc lang="pt">Um programa para conhecer a fundo a primeira divisão do futebol italiano e saber tudo sobre cada rodada: histórias, entrevistas, estatísticas, curiosidades e muito mais!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000105018_epg.jpg" />
+    <episode-num system="onscreen">S85 E348</episode-num>
+  </programme>
+  <programme start="20261214053000 -0300" stop="20261214073000 -0300" channel="ESPN 5">
+    <title lang="pt">VT - NBA: Memphis Grizzlies x Milwaukee Bucks</title>
+    <desc lang="pt">A ESPN tem a melhor cobertura da NBA, a mais importante liga de basquete do mundo. Toda semana, as maiores estrelas do esporte se enfrentam em duelos emocionantes.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001277378_epg.jpg" />
+  </programme>
+  <programme start="20261214073000 -0300" stop="20261214093000 -0300" channel="ESPN 5">
+    <title lang="pt">VT - Gil Vicente x Sporting</title>
+    <desc lang="pt">É a divisão de elite do futebol português e um dos maiores campeonatos da Europa. Acompanhe 18 clubes na luta pelo título e pelas vagas nas competições do continente.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001252201_epg.jpg" />
+  </programme>
+  <programme start="20261214093000 -0300" stop="20261214113000 -0300" channel="ESPN 5">
+    <title lang="pt">O.J.: Made in America</title>
+    <desc lang="pt">A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus personagens.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000784751_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261214113000 -0300" stop="20261214120000 -0300" channel="ESPN 5">
+    <title lang="pt">F1: The Inside Line</title>
+    <desc lang="pt">Seja bem-vindo ao mundo da principal categoria do automobilismo mundial. Acompanhe os bastidores, as principais notícias e o debate sobre as principais questões que envolvem o badalado e milionário circo da Fórmula 1.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000368514_epg.jpg" />
+  </programme>
+  <programme start="20261214120000 -0300" stop="20261214143000 -0300" channel="ESPN 5">
+    <title lang="pt">VT - NFL: Los Angeles Rams x San Francisco 49ers</title>
+    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631112_epg.jpg" />
+  </programme>
+  <programme start="20261214143000 -0300" stop="20261214153000 -0300" channel="ESPN 5">
+    <title lang="pt">Especial Rally dos Sertões: Cada Qual No Seu Tempo</title>
+    <desc lang="pt">Apresentadores, narradores e comentaristas lembram momentos marcantes das transmissões de futebol internacional dos canais ESPN.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001572852_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261214153000 -0300" stop="20261214160000 -0300" channel="ESPN 5">
+    <title lang="pt">Especial</title>
+    <desc lang="pt">Programas especiais com o melhor conteúdo dos canais ESPN. Entrevistas e matérias especiais feitas pelo melhor time do canal que mais entende de esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000597557_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261214160000 -0300" stop="20261214180000 -0300" channel="ESPN 5">
+    <title lang="pt">VT - Sunderland x Nottingham Forest</title>
+    <desc lang="pt">Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630983_epg.jpg" />
+  </programme>
+  <programme start="20261214180000 -0300" stop="20261214190000 -0300" channel="ESPN 5">
+    <title lang="pt">Resenha</title>
+    <desc lang="pt">Resenha com jogadores e ex-jogadores de futebol em um ambiente descontraído e cheio de histórias imperdíveis.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000077279_epg.jpg" />
+    <episode-num system="onscreen">S88 E348</episode-num>
+  </programme>
+  <programme start="20261214190000 -0300" stop="20261214210000 -0300" channel="ESPN 5">
+    <title lang="pt">VT - Internazionale x Torino</title>
+    <desc lang="pt">Histórias de heróis, anjos caídos e semideuses. Partidas lendárias disputadas até o último minuto em busca do título de melhor clube do país.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630951_epg.jpg" />
+  </programme>
+  <programme start="20261214210000 -0300" stop="20261214230000 -0300" channel="ESPN 5">
+    <title lang="pt">VT - Liverpool x Leeds</title>
+    <desc lang="pt">Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630980_epg.jpg" />
+  </programme>
+  <programme start="20261214230000 -0300" stop="20261215010000 -0300" channel="ESPN 5">
+    <title lang="pt">VT - Tênis: Next Gen ATP Finals</title>
+    <desc lang="pt">O ATP Masters 1000 é a mais importante série do tênis masculino depois dos quatro Grand Slams. Os principais tenistas do mundo se enfrentam em nove torneios ao longo do ano na Europa, Ásia e América do Norte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001249343_epg.jpg" />
+  </programme>
+  <programme start="20261208000000 -0300" stop="20261208020000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Grêmio x Palmeiras</title>
+    <desc lang="pt">Grêmio e Palmeiras se enfrentam pela final da Copa do Brasil no estádio Mané Garrincha.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632710_epg.jpg" />
+  </programme>
+  <programme start="20261208020000 -0300" stop="20261208040000 -0300" channel="GE TV HD">
     <title lang="pt">VT - Palmeiras x Estudiantes</title>
     <desc lang="pt">Os maiores atletas do futebol, disputam a taça da libertadores.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001624637_epg.jpg" />
   </programme>
-  <programme start="20261208023000 -0300" stop="20261208053000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - NFL: Washington Commanders x Arizona Cardinals</title>
-    <desc lang="pt">A NFL está de volta! E chegou a hora de viver cada jogada, vibrar com os touchdowns e acompanhar o talento das grandes estrelas. Viva a NFL!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625436_epg.jpg" />
+  <programme start="20261208040000 -0300" stop="20261208060000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Japão x Brasil</title>
+    <desc lang="pt">Japão e Brasil jogam no Campeonato Amistoso Internacional Feminino.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627121_epg.jpg" />
   </programme>
-  <programme start="20261208053000 -0300" stop="20261208070000 -0300" channel="GE TV HD">
+  <programme start="20261208060000 -0300" stop="20261208070000 -0300" channel="GE TV HD">
     <title lang="pt">Giro da Rodada</title>
     <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
-    <episode-num system="onscreen">S85 E342</episode-num>
+    <episode-num system="onscreen">S86 E342</episode-num>
   </programme>
   <programme start="20261208070000 -0300" stop="20261208090000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Norde Vôlei x Goiás</title>
-    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628475_epg.jpg" />
+    <title lang="pt">VT - Santos x Botafogo</title>
+    <desc lang="pt">Santos e Botafogo jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Vila Belmiro, em Santos (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629264_epg.jpg" />
   </programme>
   <programme start="20261208090000 -0300" stop="20261208110000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Suzano x Praia Clube</title>
-    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628476_epg.jpg" />
+    <title lang="pt">VT - Grêmio x Palmeiras</title>
+    <desc lang="pt">Grêmio e Palmeiras se enfrentam pela final da Copa do Brasil no estádio Mané Garrincha.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632710_epg.jpg" />
   </programme>
   <programme start="20261208110000 -0300" stop="20261208130000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Campinas x Suzano</title>
-    <desc lang="pt">Talento, emoção e rivalidade em quadra. Acompanhe o Paulista de vôlei.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001571707_epg.jpg" />
+    <title lang="pt">VT - Palmeiras x Estudiantes</title>
+    <desc lang="pt">Os maiores atletas do futebol, disputam a taça da libertadores.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001624637_epg.jpg" />
   </programme>
-  <programme start="20261208130000 -0300" stop="20261208140000 -0300" channel="GE TV HD">
+  <programme start="20261208130000 -0300" stop="20261208141500 -0300" channel="GE TV HD">
     <title lang="pt">Giro da Rodada</title>
     <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
     <episode-num system="onscreen">S83 E342</episode-num>
   </programme>
-  <programme start="20261208140000 -0300" stop="20261208160000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - São Paulo x Fluminense</title>
-    <desc lang="pt">São Paulo e Fluminense jogam pela 35ª rodada do Segundo Turno do Campeonato Brasileirão.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617208_epg.jpg" />
+  <programme start="20261208141500 -0300" stop="20261208151500 -0300" channel="GE TV HD">
+    <title lang="pt">VT - São José x Monte Carmelo</title>
+    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631036_epg.jpg" />
   </programme>
-  <programme start="20261208160000 -0300" stop="20261208180000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Vitória x Santos</title>
-    <desc lang="pt">Vitória e Santos jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Manoel Barradas, em Salvador (BA).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627129_epg.jpg" />
+  <programme start="20261208151500 -0300" stop="20261208161500 -0300" channel="GE TV HD">
+    <title lang="pt">VT - São José x Monte Carmelo</title>
+    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631036_epg.jpg" />
   </programme>
-  <programme start="20261208180000 -0300" stop="20261208200000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Santos x Botafogo</title>
-    <desc lang="pt">Santos e Botafogo jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Vila Belmiro, em Santos (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629264_epg.jpg" />
+  <programme start="20261208161500 -0300" stop="20261208171500 -0300" channel="GE TV HD">
+    <title lang="pt">VT - São José x Monte Carmelo</title>
+    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631036_epg.jpg" />
   </programme>
-  <programme start="20261208200000 -0300" stop="20261208220000 -0300" channel="GE TV HD">
-    <title lang="pt">Prêmio Campeonato Brasileiro - Ao Vivo</title>
-    <desc lang="pt">Assista com todos os detalhes o Prêmio Campeonato Brasileiro.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001403200_epg.jpg" />
+  <programme start="20261208171500 -0300" stop="20261208181500 -0300" channel="GE TV HD">
+    <title lang="pt">VT - São José x Monte Carmelo</title>
+    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631036_epg.jpg" />
   </programme>
-  <programme start="20261208220000 -0300" stop="20261209000000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - NFL: Washington Commanders x Arizona Cardinals</title>
-    <desc lang="pt">A NFL está de volta! E chegou a hora de viver cada jogada, vibrar com os touchdowns e acompanhar o talento das grandes estrelas. Viva a NFL!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625436_epg.jpg" />
+  <programme start="20261208181500 -0300" stop="20261208203000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - São José x Monte Carmelo</title>
+    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631036_epg.jpg" />
   </programme>
-  <programme start="20261209000000 -0300" stop="20261209030000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - NFL: Washington Commanders x Arizona Cardinals</title>
-    <desc lang="pt">A NFL está de volta! E chegou a hora de viver cada jogada, vibrar com os touchdowns e acompanhar o talento das grandes estrelas. Viva a NFL!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625436_epg.jpg" />
+  <programme start="20261208203000 -0300" stop="20261208223000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Sesi Bauru x Praia Clube</title>
+    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631034_epg.jpg" />
   </programme>
-  <programme start="20261209030000 -0300" stop="20261209060000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - NFL: Kansas City Chiefs x Buffalo Bills</title>
-    <desc lang="pt">A NFL está de volta! E chegou a hora de viver cada jogada, vibrar com os touchdowns e acompanhar o talento das grandes estrelas. Viva a NFL!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001624638_epg.jpg" />
+  <programme start="20261208223000 -0300" stop="20261208230000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S82 E342</episode-num>
+  </programme>
+  <programme start="20261208230000 -0300" stop="20261209020000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - NFL: Kansas City Chiefs x Los Angeles Rams</title>
+    <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. ...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629843_epg.jpg" />
+  </programme>
+  <programme start="20261209020000 -0300" stop="20261209050000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - NFL: Buffalo Bills x New England Patriots</title>
+    <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. ...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631013_epg.jpg" />
+  </programme>
+  <programme start="20261209050000 -0300" stop="20261209060000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S85 E343</episode-num>
   </programme>
   <programme start="20261209060000 -0300" stop="20261209070000 -0300" channel="GE TV HD">
     <title lang="pt">Giro da Rodada</title>
@@ -4289,192 +4464,223 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
     <episode-num system="onscreen">S86 E343</episode-num>
   </programme>
-  <programme start="20261209070000 -0300" stop="20261209090000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Praia Clube x Osasco</title>
-    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628474_epg.jpg" />
-  </programme>
-  <programme start="20261209090000 -0300" stop="20261209110000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Norde Vôlei x Goiás</title>
-    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628475_epg.jpg" />
-  </programme>
-  <programme start="20261209110000 -0300" stop="20261209130000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Suzano x Praia Clube</title>
-    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628476_epg.jpg" />
-  </programme>
-  <programme start="20261209130000 -0300" stop="20261209150000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Campinas x Suzano</title>
-    <desc lang="pt">Talento, emoção e rivalidade em quadra. Acompanhe o Paulista de vôlei.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001571707_epg.jpg" />
-  </programme>
-  <programme start="20261209150000 -0300" stop="20261209160000 -0300" channel="GE TV HD">
+  <programme start="20261209070000 -0300" stop="20261209080000 -0300" channel="GE TV HD">
     <title lang="pt">Giro da Rodada</title>
     <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
-    <episode-num system="onscreen">S85 E343</episode-num>
+    <episode-num system="onscreen">S87 E343</episode-num>
   </programme>
-  <programme start="20261209160000 -0300" stop="20261209180000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - São Paulo x Fluminense</title>
-    <desc lang="pt">São Paulo e Fluminense jogam pela 35ª rodada do Segundo Turno do Campeonato Brasileirão.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617208_epg.jpg" />
+  <programme start="20261209080000 -0300" stop="20261209100000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Palmeiras x Fluminense</title>
+    <desc lang="pt">Palmeiras e Fluminense jogam a rodada de volta da Semifinal da Libertadores, no Nubank Parque, em São Paulo (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001585496_epg.jpg" />
   </programme>
-  <programme start="20261209180000 -0300" stop="20261209200000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Vitória x Santos</title>
-    <desc lang="pt">Vitória e Santos jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Manoel Barradas, em Salvador (BA).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627129_epg.jpg" />
+  <programme start="20261209100000 -0300" stop="20261209120000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Fluminense x Palmeiras</title>
+    <desc lang="pt">Fluminense e Palmeiras jogam a rodada de ida da Semifinal da Libertadores, no Maracanã, no Rio de Janeiro (RJ).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001572319_epg.jpg" />
   </programme>
-  <programme start="20261209200000 -0300" stop="20261209213000 -0300" channel="GE TV HD">
-    <title lang="pt">Programação do Canal</title>
-    <desc lang="pt">Sinopse não Disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001370834_epg.jpg" />
-  </programme>
-  <programme start="20261209213000 -0300" stop="20261209233000 -0300" channel="GE TV HD">
-    <title lang="pt">Programação do Canal</title>
-    <desc lang="pt">Sinopse não Disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001370834_epg.jpg" />
-  </programme>
-  <programme start="20261209233000 -0300" stop="20261210003000 -0300" channel="GE TV HD">
-    <title lang="pt">Tropa GE TV - Ao Vivo</title>
-    <desc lang="pt">O Tropa Ge TV faz o esquenta ao vivo para a rodada do Campeonato Brasileiro com análises, quadros, informação e diversão, trazendo uma abordagem leve e bem-humorada para os jogos da competição.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118388_epg.jpg" />
-    <episode-num system="onscreen">S83 E343</episode-num>
-  </programme>
-  <programme start="20261210003000 -0300" stop="20261210023000 -0300" channel="GE TV HD">
+  <programme start="20261209120000 -0300" stop="20261209140000 -0300" channel="GE TV HD">
     <title lang="pt">VT - Palmeiras x Estudiantes</title>
     <desc lang="pt">Os maiores atletas do futebol, disputam a taça da libertadores.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001624637_epg.jpg" />
   </programme>
-  <programme start="20261210023000 -0300" stop="20261210053000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - NFL: Washington Commanders x Arizona Cardinals</title>
-    <desc lang="pt">A NFL está de volta! E chegou a hora de viver cada jogada, vibrar com os touchdowns e acompanhar o talento das grandes estrelas. Viva a NFL!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625436_epg.jpg" />
+  <programme start="20261209140000 -0300" stop="20261209160000 -0300" channel="GE TV HD">
+    <title lang="pt">Palmeiras x Toluca - Ao Vivo</title>
+    <desc lang="pt">Palmeiras e Toluca jogam pela 2ª fase da Copa Intercontinental da FIFA.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631099_epg.jpg" />
   </programme>
-  <programme start="20261210053000 -0300" stop="20261210070000 -0300" channel="GE TV HD">
+  <programme start="20261209160000 -0300" stop="20261209170000 -0300" channel="GE TV HD">
+    <title lang="pt">Tropa GE TV - Ao Vivo</title>
+    <desc lang="pt">O Tropa Ge TV faz o esquenta ao vivo para a rodada do Campeonato Brasileiro com análises, quadros, informação e diversão, trazendo uma abordagem leve e bem-humorada para os jogos da competição.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118388_epg.jpg" />
+    <episode-num system="onscreen">S86 E343</episode-num>
+  </programme>
+  <programme start="20261209170000 -0300" stop="20261209190000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Grêmio x Palmeiras</title>
+    <desc lang="pt">Grêmio e Palmeiras se enfrentam pela final da Copa do Brasil no estádio Mané Garrincha.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632710_epg.jpg" />
+  </programme>
+  <programme start="20261209190000 -0300" stop="20261209200000 -0300" channel="GE TV HD">
     <title lang="pt">Giro da Rodada</title>
     <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
-    <episode-num system="onscreen">S85 E344</episode-num>
+    <episode-num system="onscreen">S89 E343</episode-num>
   </programme>
-  <programme start="20261210070000 -0300" stop="20261210090000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Norde Vôlei x Goiás</title>
+  <programme start="20261209200000 -0300" stop="20261209220000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Mackenzie x Pinheiros</title>
+    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634088_epg.jpg" />
+  </programme>
+  <programme start="20261209220000 -0300" stop="20261210000000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - São José x Monte Carmelo</title>
     <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628475_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631036_epg.jpg" />
   </programme>
-  <programme start="20261210090000 -0300" stop="20261210110000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Suzano x Praia Clube</title>
-    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628476_epg.jpg" />
+  <programme start="20261210000000 -0300" stop="20261210030000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - NFL: Buffalo Bills x New England Patriots</title>
+    <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. ...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631013_epg.jpg" />
   </programme>
-  <programme start="20261210110000 -0300" stop="20261210130000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Campinas x Suzano</title>
-    <desc lang="pt">Talento, emoção e rivalidade em quadra. Acompanhe o Paulista de vôlei.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001571707_epg.jpg" />
+  <programme start="20261210030000 -0300" stop="20261210060000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - NFL: Kansas City Chiefs x Los Angeles Rams</title>
+    <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. ...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629843_epg.jpg" />
   </programme>
-  <programme start="20261210130000 -0300" stop="20261210140000 -0300" channel="GE TV HD">
+  <programme start="20261210060000 -0300" stop="20261210070000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S86 E344</episode-num>
+  </programme>
+  <programme start="20261210070000 -0300" stop="20261210073000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S87 E344</episode-num>
+  </programme>
+  <programme start="20261210073000 -0300" stop="20261210093000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Grêmio x Palmeiras</title>
+    <desc lang="pt">Grêmio e Palmeiras se enfrentam pela final da Copa do Brasil no estádio Mané Garrincha.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632710_epg.jpg" />
+  </programme>
+  <programme start="20261210093000 -0300" stop="20261210113000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Palmeiras x Estudiantes</title>
+    <desc lang="pt">Os maiores atletas do futebol, disputam a taça da libertadores.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001624637_epg.jpg" />
+  </programme>
+  <programme start="20261210113000 -0300" stop="20261210133000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Palmeiras x Toluca</title>
+    <desc lang="pt">Palmeiras e Toluca jogam pela 2ª fase da Copa Intercontinental da FIFA.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632711_epg.jpg" />
+  </programme>
+  <programme start="20261210133000 -0300" stop="20261210143000 -0300" channel="GE TV HD">
     <title lang="pt">Giro da Rodada</title>
     <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
     <episode-num system="onscreen">S83 E344</episode-num>
   </programme>
-  <programme start="20261210140000 -0300" stop="20261210160000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - São Paulo x Fluminense</title>
-    <desc lang="pt">São Paulo e Fluminense jogam pela 35ª rodada do Segundo Turno do Campeonato Brasileirão.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617208_epg.jpg" />
+  <programme start="20261210143000 -0300" stop="20261210163000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Sesi Bauru x Praia Clube</title>
+    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631034_epg.jpg" />
   </programme>
-  <programme start="20261210160000 -0300" stop="20261210180000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Vitória x Santos</title>
-    <desc lang="pt">Vitória e Santos jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Manoel Barradas, em Salvador (BA).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627129_epg.jpg" />
+  <programme start="20261210163000 -0300" stop="20261210170000 -0300" channel="GE TV HD">
+    <title lang="pt">Pré-Jogo - Vôlei Feminino - Vakifbank Sk x SESI-Bauru - Ao Vivo</title>
+    <desc lang="pt">É hora de analisar. Você confere as últimas informações, escalações, análises táticas, destaques individuais e o clima dentro e fora de campo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634085_epg.jpg" />
   </programme>
-  <programme start="20261210180000 -0300" stop="20261210200000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Santos x Botafogo</title>
-    <desc lang="pt">Santos e Botafogo jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Vila Belmiro, em Santos (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629264_epg.jpg" />
+  <programme start="20261210170000 -0300" stop="20261210190000 -0300" channel="GE TV HD">
+    <title lang="pt">Vakifbank Sk x SESI-Bauru - Ao Vivo</title>
+    <desc lang="pt">Os maiores clubes do planeta entram em quadra em busca da glória máxima do vôlei feminino. É o Mundial de Clubes Feminino de Vôlei!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632747_epg.jpg" />
   </programme>
-  <programme start="20261210200000 -0300" stop="20261210220000 -0300" channel="GE TV HD">
-    <title lang="pt">Programação do Canal</title>
-    <desc lang="pt">Sinopse não Disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001370834_epg.jpg" />
+  <programme start="20261210190000 -0300" stop="20261210200000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S89 E344</episode-num>
   </programme>
-  <programme start="20261210220000 -0300" stop="20261211010000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - NFL: Washington Commanders x Arizona Cardinals</title>
-    <desc lang="pt">A NFL está de volta! E chegou a hora de viver cada jogada, vibrar com os touchdowns e acompanhar o talento das grandes estrelas. Viva a NFL!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625436_epg.jpg" />
+  <programme start="20261210200000 -0300" stop="20261210203000 -0300" channel="GE TV HD">
+    <title lang="pt">Pré-Jogo - Vôlei Feminino - Osasco x Nec Red Rockets Kawasaki - Ao …</title>
+    <desc lang="pt">É hora de analisar. Você confere as últimas informações, escalações, análises táticas, destaques individuais e o clima dentro e fora de campo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634084_epg.jpg" />
   </programme>
-  <programme start="20261211010000 -0300" stop="20261211040000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - NFL: Kansas City Chiefs x Buffalo Bills</title>
-    <desc lang="pt">A NFL está de volta! E chegou a hora de viver cada jogada, vibrar com os touchdowns e acompanhar o talento das grandes estrelas. Viva a NFL!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001624638_epg.jpg" />
+  <programme start="20261210203000 -0300" stop="20261210223000 -0300" channel="GE TV HD">
+    <title lang="pt">Osasco x Nec Red Rockets Kawasaki - Ao Vivo</title>
+    <desc lang="pt">Os maiores clubes do planeta entram em quadra em busca da glória máxima do vôlei feminino. É o Mundial de Clubes Feminino de Vôlei!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634089_epg.jpg" />
   </programme>
-  <programme start="20261211040000 -0300" stop="20261211060000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Brasil x Singapura</title>
-    <desc lang="pt">As maiores estrelas do futebol masculino, se enfrentam em mais um amistoso internacional, aqui no sportv!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001610774_epg.jpg" />
+  <programme start="20261210223000 -0300" stop="20261211003000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Praia Clube x Osasco</title>
+    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628474_epg.jpg" />
   </programme>
-  <programme start="20261211060000 -0300" stop="20261211070000 -0300" channel="GE TV HD">
+  <programme start="20261211003000 -0300" stop="20261211023000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Mackenzie x Pinheiros</title>
+    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634088_epg.jpg" />
+  </programme>
+  <programme start="20261211023000 -0300" stop="20261211053000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - NFL: Buffalo Bills x New England Patriots</title>
+    <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. ...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631013_epg.jpg" />
+  </programme>
+  <programme start="20261211053000 -0300" stop="20261211063000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S85 E345</episode-num>
+  </programme>
+  <programme start="20261211063000 -0300" stop="20261211073000 -0300" channel="GE TV HD">
     <title lang="pt">Giro da Rodada</title>
     <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
     <episode-num system="onscreen">S86 E345</episode-num>
   </programme>
-  <programme start="20261211070000 -0300" stop="20261211090000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - São Paulo x Fluminense</title>
-    <desc lang="pt">São Paulo e Fluminense jogam pela 35ª rodada do Segundo Turno do Campeonato Brasileirão.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001617208_epg.jpg" />
-  </programme>
-  <programme start="20261211090000 -0300" stop="20261211110000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Vitória x Santos</title>
-    <desc lang="pt">Vitória e Santos jogam pela 37ª rodada do Segundo Turno do Brasileirão, no Manoel Barradas, em Salvador (BA).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627129_epg.jpg" />
-  </programme>
-  <programme start="20261211110000 -0300" stop="20261211130000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Santos x Botafogo</title>
-    <desc lang="pt">Santos e Botafogo jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Vila Belmiro, em Santos (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629264_epg.jpg" />
-  </programme>
-  <programme start="20261211130000 -0300" stop="20261211140000 -0300" channel="GE TV HD">
+  <programme start="20261211073000 -0300" stop="20261211083000 -0300" channel="GE TV HD">
     <title lang="pt">Giro da Rodada</title>
     <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S87 E345</episode-num>
+  </programme>
+  <programme start="20261211083000 -0300" stop="20261211093000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S88 E345</episode-num>
+  </programme>
+  <programme start="20261211093000 -0300" stop="20261211103000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S89 E345</episode-num>
+  </programme>
+  <programme start="20261211103000 -0300" stop="20261211133000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S80 E345</episode-num>
+  </programme>
+  <programme start="20261211133000 -0300" stop="20261211143000 -0300" channel="GE TV HD">
+    <title lang="pt">Sorteio Copa do Mundo Feminina 2027</title>
+    <desc lang="pt">Sorteio da Copa do Mundo Feminina 2027.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119785_epg.jpg" />
     <episode-num system="onscreen">S83 E345</episode-num>
   </programme>
-  <programme start="20261211140000 -0300" stop="20261211160000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Suzano x Praia Clube</title>
+  <programme start="20261211143000 -0300" stop="20261211153000 -0300" channel="GE TV HD">
+    <title lang="pt">Sorteio Copa do Mundo Feminina 2027</title>
+    <desc lang="pt">Sorteio da Copa do Mundo Feminina 2027.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119785_epg.jpg" />
+    <episode-num system="onscreen">S84 E345</episode-num>
+  </programme>
+  <programme start="20261211153000 -0300" stop="20261211163000 -0300" channel="GE TV HD">
+    <title lang="pt">Sorteio Copa do Mundo Feminina 2027</title>
+    <desc lang="pt">Sorteio da Copa do Mundo Feminina 2027.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119785_epg.jpg" />
+    <episode-num system="onscreen">S85 E345</episode-num>
+  </programme>
+  <programme start="20261211163000 -0300" stop="20261211173000 -0300" channel="GE TV HD">
+    <title lang="pt">Sorteio Copa do Mundo Feminina 2027</title>
+    <desc lang="pt">Sorteio da Copa do Mundo Feminina 2027.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119785_epg.jpg" />
+    <episode-num system="onscreen">S86 E345</episode-num>
+  </programme>
+  <programme start="20261211173000 -0300" stop="20261211203000 -0300" channel="GE TV HD">
+    <title lang="pt">Sorteio Copa do Mundo Feminina 2027</title>
+    <desc lang="pt">Sorteio da Copa do Mundo Feminina 2027.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119785_epg.jpg" />
+    <episode-num system="onscreen">S87 E345</episode-num>
+  </programme>
+  <programme start="20261211203000 -0300" stop="20261211210000 -0300" channel="GE TV HD">
+    <title lang="pt">Pré-Jogo - Vôlei Feminino - Monte Carmelo x SESI-Bauru - Ao Vivo</title>
+    <desc lang="pt">É hora de analisar. Você confere as últimas informações, escalações, análises táticas, destaques individuais e o clima dentro e fora de campo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634086_epg.jpg" />
+  </programme>
+  <programme start="20261211210000 -0300" stop="20261212010000 -0300" channel="GE TV HD">
+    <title lang="pt">Monte Carmelo x SESI-Bauru - Ao Vivo</title>
     <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628476_epg.jpg" />
-  </programme>
-  <programme start="20261211160000 -0300" stop="20261211180000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Praia Clube x Osasco</title>
-    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628474_epg.jpg" />
-  </programme>
-  <programme start="20261211180000 -0300" stop="20261211183000 -0300" channel="GE TV HD">
-    <title lang="pt">Programação do Canal</title>
-    <desc lang="pt">Sinopse não Disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001370834_epg.jpg" />
-  </programme>
-  <programme start="20261211183000 -0300" stop="20261211203000 -0300" channel="GE TV HD">
-    <title lang="pt">Programação do Canal</title>
-    <desc lang="pt">Sinopse não Disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001370834_epg.jpg" />
-  </programme>
-  <programme start="20261211203000 -0300" stop="20261211223000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Suzano x Praia Clube</title>
-    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001628476_epg.jpg" />
-  </programme>
-  <programme start="20261211223000 -0300" stop="20261211230000 -0300" channel="GE TV HD">
-    <title lang="pt">Giro da Rodada</title>
-    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
-    <episode-num system="onscreen">S82 E345</episode-num>
-  </programme>
-  <programme start="20261211230000 -0300" stop="20261212010000 -0300" channel="GE TV HD">
-    <title lang="pt">VT - Brasil x Singapura</title>
-    <desc lang="pt">As maiores estrelas do futebol masculino, se enfrentam em mais um amistoso internacional, aqui no sportv!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001610774_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634094_epg.jpg" />
   </programme>
   <programme start="20261212010000 -0300" stop="20261212030000 -0300" channel="GE TV HD">
     <title lang="pt">VT - Japão x Brasil</title>
@@ -4618,6 +4824,77 @@
     <title lang="pt">VT - Vasco x Palmeiras</title>
     <desc lang="pt">Vasco e Palmeiras jogam a rodada de volta da Semifinal da Copa do Brasil, em São Januário, no Rio de Janeiro (RJ).</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001603504_epg.jpg" />
+  </programme>
+  <programme start="20261214000000 -0300" stop="20261214020000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Palmeiras x Estudiantes</title>
+    <desc lang="pt">Os maiores atletas do futebol, disputam a taça da libertadores.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001624637_epg.jpg" />
+  </programme>
+  <programme start="20261214020000 -0300" stop="20261214050000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - NFL: Washington Commanders x Arizona Cardinals</title>
+    <desc lang="pt">A NFL está de volta! E chegou a hora de viver cada jogada, vibrar com os touchdowns e acompanhar o talento das grandes estrelas. Viva a NFL!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001625436_epg.jpg" />
+  </programme>
+  <programme start="20261214050000 -0300" stop="20261214060000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S85 E348</episode-num>
+  </programme>
+  <programme start="20261214060000 -0300" stop="20261214070000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S86 E348</episode-num>
+  </programme>
+  <programme start="20261214070000 -0300" stop="20261214100000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - NFL: Buffalo Bills x New England Patriots</title>
+    <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. ...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631013_epg.jpg" />
+  </programme>
+  <programme start="20261214100000 -0300" stop="20261214110000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S80 E348</episode-num>
+  </programme>
+  <programme start="20261214110000 -0300" stop="20261214130000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Sesi Bauru x Praia Clube</title>
+    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631034_epg.jpg" />
+  </programme>
+  <programme start="20261214130000 -0300" stop="20261214150000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - Maringá x Paulistano Barueri</title>
+    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629846_epg.jpg" />
+  </programme>
+  <programme start="20261214150000 -0300" stop="20261214170000 -0300" channel="GE TV HD">
+    <title lang="pt">VT - São José x Monte Carmelo</title>
+    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631036_epg.jpg" />
+  </programme>
+  <programme start="20261214170000 -0300" stop="20261214181500 -0300" channel="GE TV HD">
+    <title lang="pt">Levantou, Cortou - Ao Vivo</title>
+    <desc lang="pt">Levantou, Cortou!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119534_epg.jpg" />
+    <episode-num system="onscreen">S87 E348</episode-num>
+  </programme>
+  <programme start="20261214181500 -0300" stop="20261214200000 -0300" channel="GE TV HD">
+    <title lang="pt">Giro da Rodada</title>
+    <desc lang="pt">Assista ao Giro da Rodada com os destaques dos Campeonatos de Futebol.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
+    <episode-num system="onscreen">S88 E348</episode-num>
+  </programme>
+  <programme start="20261214200000 -0300" stop="20261214220000 -0300" channel="GE TV HD">
+    <title lang="pt">Programação do Canal</title>
+    <desc lang="pt">Sinopse não Disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001370834_epg.jpg" />
+  </programme>
+  <programme start="20261214220000 -0300" stop="20261215003000 -0300" channel="GE TV HD">
+    <title lang="pt">Panela Sportv - Ao Vivo</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117357_epg.jpg" />
+    <episode-num system="onscreen">S82 E348</episode-num>
   </programme>
   <programme start="20261207233000 -0300" stop="20261208003000 -0300" channel="PREMIERE CLUBES HD">
     <title lang="pt">VT - Grêmio x Bahia</title>
@@ -8125,6 +8402,66 @@
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
   </programme>
+  <programme start="20261214000000 -0300" stop="20261214020000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20261214020000 -0300" stop="20261214040000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20261214040000 -0300" stop="20261214060000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20261214060000 -0300" stop="20261214080000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20261214080000 -0300" stop="20261214100000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20261214100000 -0300" stop="20261214120000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20261214120000 -0300" stop="20261214140000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20261214140000 -0300" stop="20261214160000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20261214160000 -0300" stop="20261214180000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20261214180000 -0300" stop="20261214200000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20261214200000 -0300" stop="20261214220000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20261214220000 -0300" stop="20261215000000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
   <programme start="20261208000000 -0300" stop="20261208020000 -0300" channel="PREMIERE 7 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
@@ -10760,14 +11097,6 @@
   <programme start="20261213004700 -0300" stop="20261214235900 -0300" channel="SPACE HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261207220000 -0300" stop="20261208000000 -0300" channel="SPORTV 3">
-    <title lang="pt">Surfe - Melhores Momentos</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001297372_epg.jpg" />
-    <rating system="BR">
-      <value>1</value>
-    </rating>
-  </programme>
   <programme start="20261208000000 -0300" stop="20261208014500 -0300" channel="SPORTV 3">
     <title lang="pt">Surfe - Melhores Momentos</title>
     <desc lang="pt">Sinopse não disponível.</desc>
@@ -11390,6 +11719,77 @@
     <desc lang="pt">Um brasileiro que chegou como um meteoro à elite do surfe, experimentou altos e baixos, lutou e conseguiu se levantar. O nome dele é João Chianca.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114972_epg.jpg" />
     <episode-num system="onscreen">S83 E347</episode-num>
+  </programme>
+  <programme start="20261214000500 -0300" stop="20261214020500 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP de Abi Dhabi</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630996_epg.jpg" />
+  </programme>
+  <programme start="20261214020500 -0300" stop="20261214040500 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP do Brasil - São Paulo</title>
+    <desc lang="pt">"Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!".</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001616276_epg.jpg" />
+  </programme>
+  <programme start="20261214040500 -0300" stop="20261214060500 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP de Singapura</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001565771_epg.jpg" />
+  </programme>
+  <programme start="20261214060500 -0300" stop="20261214080500 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP do Catar</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001626359_epg.jpg" />
+  </programme>
+  <programme start="20261214080500 -0300" stop="20261214100500 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP de Abi Dhabi</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630996_epg.jpg" />
+  </programme>
+  <programme start="20261214100500 -0300" stop="20261214120500 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP da Itália</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001531543_epg.jpg" />
+  </programme>
+  <programme start="20261214120500 -0300" stop="20261214140500 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP do Brasil - São Paulo</title>
+    <desc lang="pt">"Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!".</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001616276_epg.jpg" />
+  </programme>
+  <programme start="20261214140500 -0300" stop="20261214164500 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP do México</title>
+    <desc lang="pt">"Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!".</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001616278_epg.jpg" />
+  </programme>
+  <programme start="20261214164500 -0300" stop="20261214170000 -0300" channel="SPORTV 3">
+    <title lang="pt">Vitórias Para Sempre Senna Donington Park 1993 (GP Da Europa) - Rubinho</title>
+    <desc lang="pt">A maior primeira volta de um piloto de F1 teve Ayrton Senna como protagonista e abriu uma vitória incontestável em Donington Park, na Inglaterra.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001411673_epg.jpg" />
+  </programme>
+  <programme start="20261214170000 -0300" stop="20261214190000 -0300" channel="SPORTV 3">
+    <title lang="pt">Grand Slam De Judô - Finais - Tóquio, Japão</title>
+    <desc lang="pt">Veja as grandes estrelas internacionais do Judô aqui no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001407799_epg.jpg" />
+  </programme>
+  <programme start="20261214190000 -0300" stop="20261214200000 -0300" channel="SPORTV 3">
+    <title lang="pt">Wsl Replay 2026 - Etapa Portugal - Inside Pro Surfing</title>
+    <desc lang="pt">As maiores emoções do Circuito Mundial de surfe, você acompanha aqui no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631009_epg.jpg" />
+  </programme>
+  <programme start="20261214200000 -0300" stop="20261214220000 -0300" channel="SPORTV 3">
+    <title lang="pt">Surfe - Melhores Momentos</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001297372_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261214220000 -0300" stop="20261215000000 -0300" channel="SPORTV 3">
+    <title lang="pt">Surfe - Melhores Momentos</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001297372_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
   </programme>
   <programme start="20261207230000 -0300" stop="20261208010000 -0300" channel="SPORTV 2">
     <title lang="pt">VT - Cruzeiro x Praia Clube</title>
@@ -13381,11 +13781,6 @@
     <desc lang="pt">Sinopse não disponível.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
   </programme>
-  <programme start="20261207230000 -0300" stop="20261208000000 -0300" channel="SportyNet + 3">
-    <title lang="pt">Programação Esportiva</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
-  </programme>
   <programme start="20261208000000 -0300" stop="20261208030000 -0300" channel="SportyNet + 3">
     <title lang="pt">Programação Esportiva</title>
     <desc lang="pt">Sinopse não disponível.</desc>
@@ -13627,6 +14022,51 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
   </programme>
   <programme start="20261213220000 -0300" stop="20261214000000 -0300" channel="SportyNet + 3">
+    <title lang="pt">Programação Esportiva</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
+  </programme>
+  <programme start="20261214000000 -0300" stop="20261214030000 -0300" channel="SportyNet + 3">
+    <title lang="pt">Programação Esportiva</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
+  </programme>
+  <programme start="20261214030000 -0300" stop="20261214060000 -0300" channel="SportyNet + 3">
+    <title lang="pt">Programação Esportiva</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
+  </programme>
+  <programme start="20261214060000 -0300" stop="20261214090000 -0300" channel="SportyNet + 3">
+    <title lang="pt">Programação Esportiva</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
+  </programme>
+  <programme start="20261214090000 -0300" stop="20261214120000 -0300" channel="SportyNet + 3">
+    <title lang="pt">Programação Esportiva</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
+  </programme>
+  <programme start="20261214120000 -0300" stop="20261214150000 -0300" channel="SportyNet + 3">
+    <title lang="pt">Programação Esportiva</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
+  </programme>
+  <programme start="20261214150000 -0300" stop="20261214180000 -0300" channel="SportyNet + 3">
+    <title lang="pt">Programação Esportiva</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
+  </programme>
+  <programme start="20261214180000 -0300" stop="20261214194000 -0300" channel="SportyNet + 3">
+    <title lang="pt">Programação Esportiva</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
+  </programme>
+  <programme start="20261214194000 -0300" stop="20261214230000 -0300" channel="SportyNet + 3">
+    <title lang="pt">Programação Esportiva</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
+  </programme>
+  <programme start="20261214230000 -0300" stop="20261215000000 -0300" channel="SportyNet + 3">
     <title lang="pt">Programação Esportiva</title>
     <desc lang="pt">Sinopse não disponível.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
@@ -14120,23 +14560,70 @@
     <desc lang="pt">Bayer Leverkusen e Borussia Monchengladbach jogam pela 12ª rodada do Primeiro Turno da Campeonato Bundesliga, na BayArena, em Leverkusen, Alemanha.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629161_epg.jpg" />
   </programme>
-  <programme start="20261207215700 -0300" stop="20261207233000 -0300" channel="TNT HD">
-    <title lang="pt">Tire 5 Cartas</title>
-    <desc lang="pt">Fátima é uma taróloga trambiqueira que aplica golpes em seus clientes com a ajuda de seu marido. Sem querer, ela se envolve no roubo de um anel e acaba tendo que fugir para sua cidade natal.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001132851_epg.jpg" />
-    <rating system="BR">
-      <value>14</value>
-    </rating>
+  <programme start="20261214000000 -0300" stop="20261214015500 -0300" channel="SportyNet HD">
+    <title lang="pt">VT - Schalke 04 x Borussia Dortmund</title>
+    <desc lang="pt">Schalke 04 e Borussia Dortmund jogam pela 12ª rodada do Primeiro Turno da Campeonato Bundesliga, na Veltins-Arena, em Gelsenkirchen, Alemanha.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630558_epg.jpg" />
   </programme>
-  <programme start="20261207233000 -0300" stop="20261207235400 -0300" channel="TNT HD">
-    <title lang="pt">Todo Mundo Odeia O Chris</title>
-    <sub-title lang="pt">Todo Mundo Odeia Apostar</sub-title>
-    <desc lang="pt">Chris torna-se o analista de apostas favorito de Bed-Stuy depois que Doc descobre que ele tem um talento natural para prever o resultado de um jogo.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000051563_epg.jpg" />
-    <episode-num system="onscreen">S2 E19</episode-num>
-    <rating system="BR">
-      <value>1</value>
-    </rating>
+  <programme start="20261214015500 -0300" stop="20261214035000 -0300" channel="SportyNet HD">
+    <title lang="pt">VT - Cruz Azul x Toluca</title>
+    <desc lang="pt">Cruz Azul e Toluca jogam a rodada de volta da Semifinalª fase da Campeonato Liga MX, no Nemesio Díez, em Toluca, México.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631907_epg.jpg" />
+  </programme>
+  <programme start="20261214035000 -0300" stop="20261214054500 -0300" channel="SportyNet HD">
+    <title lang="pt">VT - Villarreal x Real Sociedad</title>
+    <desc lang="pt">Villarreal e Real Sociedad jogam pela 15ª rodada do Primeiro Turno da Campeonato La Liga, no de la Cerámica, em Vila-real, Espanha.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627513_epg.jpg" />
+  </programme>
+  <programme start="20261214054500 -0300" stop="20261214080000 -0300" channel="SportyNet HD">
+    <title lang="pt">VT - Bayer Leverkusen x Borussia Monchengladbach</title>
+    <desc lang="pt">Bayer Leverkusen e Borussia Monchengladbach jogam pela 12ª rodada do Primeiro Turno da Campeonato Bundesliga, na BayArena, em Leverkusen, Alemanha.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629161_epg.jpg" />
+  </programme>
+  <programme start="20261214080000 -0300" stop="20261214095500 -0300" channel="SportyNet HD">
+    <title lang="pt">VT - Racing Santander x Deportivo de la Coruña</title>
+    <desc lang="pt">Racing Santander e Deportivo de la Coruña jogam pela 15ª rodada do Primeiro Turno da Campeonato La Liga, no El Sardinero, em Santander, Espanha.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627511_epg.jpg" />
+  </programme>
+  <programme start="20261214095500 -0300" stop="20261214120000 -0300" channel="SportyNet HD">
+    <title lang="pt">VT - Como x Cremonese</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627493_epg.jpg" />
+  </programme>
+  <programme start="20261214120000 -0300" stop="20261214143400 -0300" channel="SportyNet HD">
+    <title lang="pt">VT - Pisa x Sampdoria</title>
+    <desc lang="pt">Pisa e Sampdoria jogam pela 15ª rodada do Primeiro Turno do Campeonato Italiano, Série B.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627515_epg.jpg" />
+  </programme>
+  <programme start="20261214143400 -0300" stop="20261214163000 -0300" channel="SportyNet HD">
+    <title lang="pt">VT - Juventus x Udinese</title>
+    <desc lang="pt">Juventus e Udinese jogam pela 14ª rodada do Primeiro Turno do Campeonato Italiano, no Allianz Stadium, em Turim, Itália.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629165_epg.jpg" />
+  </programme>
+  <programme start="20261214163000 -0300" stop="20261214164500 -0300" channel="SportyNet HD">
+    <title lang="pt">Programação SportyNet</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
+  </programme>
+  <programme start="20261214164500 -0300" stop="20261214190300 -0300" channel="SportyNet HD">
+    <title lang="pt">Programação SportyNet</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001350484_epg.jpg" />
+  </programme>
+  <programme start="20261214190300 -0300" stop="20261214204900 -0300" channel="SportyNet HD">
+    <title lang="pt">VT - Internazionale x Genoa</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627495_epg.jpg" />
+  </programme>
+  <programme start="20261214204900 -0300" stop="20261214230000 -0300" channel="SportyNet HD">
+    <title lang="pt">VT - Cruz Azul x Toluca</title>
+    <desc lang="pt">Cruz Azul e Toluca jogam a rodada de volta da Semifinalª fase da Campeonato Liga MX, no Nemesio Díez, em Toluca, México.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631907_epg.jpg" />
+  </programme>
+  <programme start="20261214230000 -0300" stop="20261215010000 -0300" channel="SportyNet HD">
+    <title lang="pt">VT - Fiorentina x Cagliari</title>
+    <desc lang="pt">Fiorentina e Cagliari jogam pela 14ª rodada do Primeiro Turno do Campeonato Italiano, no Artemio Franchi, em Florença, Itália.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631901_epg.jpg" />
   </programme>
   <programme start="20261207235400 -0300" stop="20261208001700 -0300" channel="TNT HD">
     <title lang="pt">Todo Mundo Odeia O Chris</title>
@@ -14384,9 +14871,9 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001206593_epg.jpg" />
   </programme>
   <programme start="20261208144300 -0300" stop="20261208170100 -0300" channel="TNT HD">
-    <title lang="pt">Villareal x Sabah FK - Ao Vivo</title>
-    <desc lang="pt">Villareal e Sabah FK jogam pela 6ª rodada da 1ª fase da UEFA Champions League.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632706_epg.jpg" />
+    <title lang="pt">Villareal x Sabah - Ao Vivo</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001626432_epg.jpg" />
   </programme>
   <programme start="20261208170100 -0300" stop="20261208190100 -0300" channel="TNT HD">
     <title lang="pt">Barcelona x Manchester City - Ao Vivo</title>
@@ -15464,7 +15951,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261213001600 -0300" stop="20261213235900 -0300" channel="TNT HD">
+  <programme start="20261213001600 -0300" stop="20261214235900 -0300" channel="TNT HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
 </tv>
