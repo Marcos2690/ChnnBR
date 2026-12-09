@@ -8104,27 +8104,27 @@
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
   </programme>
-  <programme start="20261209140000 -0300" stop="20261209160000 -0300" channel="PREMIERE 6 HD">
+  <programme start="20261209140000 -0300" stop="20261209170000 -0300" channel="PREMIERE 6 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
   </programme>
-  <programme start="20261209160000 -0300" stop="20261209180000 -0300" channel="PREMIERE 6 HD">
+  <programme start="20261209170000 -0300" stop="20261209200000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">SESI-Bauru x Zhetysu VC - Ao Vivo</title>
+    <desc lang="pt">SESI-Bauru e Zhetysu VC jogam no Campeonato Mundial Feminino de Vôlei.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634841_epg.jpg" />
+  </programme>
+  <programme start="20261209200000 -0300" stop="20261209203000 -0300" channel="PREMIERE 6 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
   </programme>
-  <programme start="20261209180000 -0300" stop="20261209200000 -0300" channel="PREMIERE 6 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  <programme start="20261209203000 -0300" stop="20261209233000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">Osasco x Eczacibasi Peron Istanbul - Ao Vivo</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634842_epg.jpg" />
   </programme>
-  <programme start="20261209200000 -0300" stop="20261209220000 -0300" channel="PREMIERE 6 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
-  </programme>
-  <programme start="20261209220000 -0300" stop="20261210000000 -0300" channel="PREMIERE 6 HD">
+  <programme start="20261209233000 -0300" stop="20261210000000 -0300" channel="PREMIERE 6 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
@@ -8179,20 +8179,15 @@
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
   </programme>
-  <programme start="20261210200000 -0300" stop="20261210220000 -0300" channel="PREMIERE 6 HD">
+  <programme start="20261210200000 -0300" stop="20261210221500 -0300" channel="PREMIERE 6 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
   </programme>
-  <programme start="20261210220000 -0300" stop="20261211000000 -0300" channel="PREMIERE 6 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
-  </programme>
-  <programme start="20261211000000 -0300" stop="20261211020000 -0300" channel="PREMIERE 6 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  <programme start="20261210221500 -0300" stop="20261211020000 -0300" channel="PREMIERE 6 HD">
+    <title lang="pt">NFL: Minnesota Vikings x New England Patriots - Ao Vivo</title>
+    <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. ...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632721_epg.jpg" />
   </programme>
   <programme start="20261211020000 -0300" stop="20261211040000 -0300" channel="PREMIERE 6 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
@@ -11388,31 +11383,42 @@
       <value>1</value>
     </rating>
   </programme>
-  <programme start="20261209013000 -0300" stop="20261209042500 -0300" channel="SPORTV 3">
+  <programme start="20261209013000 -0300" stop="20261209041000 -0300" channel="SPORTV 3">
     <title lang="pt">VT - NFL: Buffalo Bills x New England Patriots</title>
     <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. ...</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631013_epg.jpg" />
   </programme>
-  <programme start="20261209042500 -0300" stop="20261209072000 -0300" channel="SPORTV 3">
+  <programme start="20261209041000 -0300" stop="20261209062500 -0300" channel="SPORTV 3">
     <title lang="pt">VT - NFL: Houston Texans x Pittsburgh Steelers</title>
     <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. ...</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631015_epg.jpg" />
   </programme>
-  <programme start="20261209072000 -0300" stop="20261209101500 -0300" channel="SPORTV 3">
+  <programme start="20261209062500 -0300" stop="20261209070000 -0300" channel="SPORTV 3">
+    <title lang="pt">Maria Lenk, de Braços Abertos</title>
+    <desc lang="pt">Esse episódio conta a história da família de imigrantes alemães que vem se estabelecer no Brasil. Aqui, Paul Lenk fica viúvo e passa a se corresponder com sua enteada, Rosa, na Alemanha.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114276_epg.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261209070000 -0300" stop="20261209092500 -0300" channel="SPORTV 3">
     <title lang="pt">VT - NFL: Cincinnati Bengals x Cleveland Browns</title>
     <desc lang="pt">Prepare-se para a energia contagiante da NFL. Equipes duelam em jogadas rápidas e estratégicas, onde velocidade, força e precisão se encontram.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632754_epg.jpg" />
   </programme>
-  <programme start="20261209101500 -0300" stop="20261209103000 -0300" channel="SPORTV 3">
-    <title lang="pt">Vitórias Para Sempre Senna Donington Park 1993 (GP Da Europa) - Rubinho</title>
-    <desc lang="pt">A maior primeira volta de um piloto de F1 teve Ayrton Senna como protagonista e abriu uma vitória incontestável em Donington Park, na Inglaterra.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001411673_epg.jpg" />
+  <programme start="20261209092500 -0300" stop="20261209103000 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - Melhores Momentos - GP de Singapura</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630997_epg.jpg" />
   </programme>
   <programme start="20261209103000 -0300" stop="20261209113000 -0300" channel="SPORTV 3">
-    <title lang="pt">Na Ponta Dos Dedos - Ao Vivo</title>
+    <title lang="pt">Na Ponta dos Dedos</title>
     <desc lang="pt">Não perca o podcast focado em esportes a motor, cobrindo Fórmula 1 e categorias juniores, o programa traz entrevistas exclusivas, análises técnicas e bastidores.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117356_epg.jpg" />
-    <episode-num system="onscreen">S80 E343</episode-num>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001456205_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
   </programme>
   <programme start="20261209113000 -0300" stop="20261209123000 -0300" channel="SPORTV 3">
     <title lang="pt">Fórmula 1 - Melhores Momentos - GP de Abu Dhabi</title>
@@ -11420,9 +11426,9 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632751_epg.jpg" />
   </programme>
   <programme start="20261209123000 -0300" stop="20261209142500 -0300" channel="SPORTV 3">
-    <title lang="pt">Diamond League - 14ª Etapa - Bruxelas, Bélgica</title>
+    <title lang="pt">Diamond League - 14ª Etapa - Zurique, Suiça</title>
     <desc lang="pt">Acompanhe a Diamond League, uma das principais competições de atletismo com grandes nomes do esporte.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001370585_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001525270_epg.jpg" />
   </programme>
   <programme start="20261209142500 -0300" stop="20261209145500 -0300" channel="SPORTV 3">
     <title lang="pt">Anatomy Of 3</title>
@@ -11466,125 +11472,91 @@
     <desc lang="pt">As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001279160_epg.jpg" />
   </programme>
-  <programme start="20261209233000 -0300" stop="20261210013000 -0300" channel="SPORTV 3">
+  <programme start="20261209233000 -0300" stop="20261210000500 -0300" channel="SPORTV 3">
     <title lang="pt">Meu Nome É João Chianca</title>
     <desc lang="pt">Um brasileiro que chegou como um meteoro à elite do surfe, experimentou altos e baixos, lutou e conseguiu se levantar. O nome dele é João Chianca.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114972_epg.jpg" />
     <episode-num system="onscreen">S83 E343</episode-num>
   </programme>
-  <programme start="20261210013000 -0300" stop="20261210033000 -0300" channel="SPORTV 3">
-    <title lang="pt">Diamond League - 15ª Etapa - Dia 1 - Bruxelas, Bélgica</title>
-    <desc lang="pt">Acompanhe a Diamond League, uma das principais competições de atletismo com grandes nomes do esporte.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001531088_epg.jpg" />
-  </programme>
-  <programme start="20261210033000 -0300" stop="20261210054500 -0300" channel="SPORTV 3">
-    <title lang="pt">Diamond League - 15ª Etapa - Dia 2 - Bruxelas, Bélgica</title>
-    <desc lang="pt">Acompanhe a Diamond League, uma das principais competições de atletismo com grandes nomes do esporte.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001531542_epg.jpg" />
-  </programme>
-  <programme start="20261210054500 -0300" stop="20261210071500 -0300" channel="SPORTV 3">
-    <title lang="pt">Fórmula 1 - 2º Treino Livre - GP de Abu Dhabi</title>
-    <desc lang="pt">"Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!".</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630990_epg.jpg" />
-  </programme>
-  <programme start="20261210071500 -0300" stop="20261210090000 -0300" channel="SPORTV 3">
-    <title lang="pt">Fórmula 1 - 3º Treino Livre - GP de Abu Dhabi - Ao Vivo</title>
-    <desc lang="pt">"Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!".</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630992_epg.jpg" />
-  </programme>
-  <programme start="20261210090000 -0300" stop="20261210100500 -0300" channel="SPORTV 3">
-    <title lang="pt">Fórmula 2 - Corrida Sprint - Etapa de Abu Dhabi - Ao Vivo</title>
-    <desc lang="pt">A nova geração do automobilismo mundial entra na pista em disputas intensas e decisivas Assista a Fórmula 2 aqui no sportv!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631000_epg.jpg" />
-  </programme>
-  <programme start="20261210100500 -0300" stop="20261210120000 -0300" channel="SPORTV 3">
-    <title lang="pt">Fórmula 1 - Classificação - GP de Abu Dhabi - Ao Vivo</title>
-    <desc lang="pt">"Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!".</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630994_epg.jpg" />
-  </programme>
-  <programme start="20261210120000 -0300" stop="20261210123000 -0300" channel="SPORTV 3">
-    <title lang="pt">Lendas Ayrton Senna</title>
-    <desc lang="pt">A carreira do tricampeão mundial de Fórmula 1 e um dos maiores ídolos do esporte brasileiro é contada em dois episódios.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001616282_epg.jpg" />
-    <rating system="BR">
-      <value>1</value>
-    </rating>
-  </programme>
-  <programme start="20261210123000 -0300" stop="20261210140500 -0300" channel="SPORTV 3">
-    <title lang="pt">Fórmula 1 - 3º Treino Livre - GP de Abu Dhabi</title>
-    <desc lang="pt">"Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!".</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630991_epg.jpg" />
-  </programme>
-  <programme start="20261210140500 -0300" stop="20261210150500 -0300" channel="SPORTV 3">
-    <title lang="pt">Fórmula 1 - Classificação - GP de Abu Dhabi</title>
-    <desc lang="pt">"Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!".</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630993_epg.jpg" />
-  </programme>
-  <programme start="20261210150500 -0300" stop="20261210161000 -0300" channel="SPORTV 3">
-    <title lang="pt">Fórmula 1 - Melhores Momentos - GP de Singapura</title>
+  <programme start="20261210000500 -0300" stop="20261210015500 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP de Abu Dhabi</title>
     <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630997_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001456205_epg.jpg" />
   </programme>
-  <programme start="20261210161000 -0300" stop="20261210163000 -0300" channel="SPORTV 3">
+  <programme start="20261210015500 -0300" stop="20261210035500 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP do Brasil - São Paulo</title>
+    <desc lang="pt">"Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!".</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001616276_epg.jpg" />
+  </programme>
+  <programme start="20261210035500 -0300" stop="20261210041000 -0300" channel="SPORTV 3">
     <title lang="pt">Vitórias Para Sempre Senna Donington Park 1993 (GP Da Europa) - Rubinho</title>
     <desc lang="pt">A maior primeira volta de um piloto de F1 teve Ayrton Senna como protagonista e abriu uma vitória incontestável em Donington Park, na Inglaterra.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001411673_epg.jpg" />
   </programme>
-  <programme start="20261210163000 -0300" stop="20261210173000 -0300" channel="SPORTV 3">
-    <title lang="pt">Fórmula 1 - Melhores Momentos - GP do Azerbaijão</title>
+  <programme start="20261210041000 -0300" stop="20261210065000 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP do México</title>
+    <desc lang="pt">"Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!".</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001616278_epg.jpg" />
+  </programme>
+  <programme start="20261210065000 -0300" stop="20261210085500 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP do Catar</title>
     <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632752_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001626359_epg.jpg" />
   </programme>
-  <programme start="20261210173000 -0300" stop="20261210180500 -0300" channel="SPORTV 3">
-    <title lang="pt">Baú do Esporte: Lendas</title>
-    <sub-title lang="pt">Zagallo</sub-title>
-    <desc lang="pt">Uma vida dedicada ao futebol, dos clubes à Seleção Brasileira. Talentoso, inteligente, vencedor e sempre muito sincero nas opiniões. Mário Jorge Lobo Zagallo, o único quatro vezes campeão do mundo de futebol.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000090152_epg.jpg" />
-    <episode-num system="onscreen">S87 E344</episode-num>
+  <programme start="20261210085500 -0300" stop="20261210100000 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - Melhores Momentos - GP de Abu Dhabi</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632751_epg.jpg" />
   </programme>
-  <programme start="20261210180500 -0300" stop="20261210200000 -0300" channel="SPORTV 3">
-    <title lang="pt">Surfe - Melhores Momentos</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001297372_epg.jpg" />
-    <rating system="BR">
-      <value>1</value>
-    </rating>
+  <programme start="20261210100000 -0300" stop="20261210101500 -0300" channel="SPORTV 3">
+    <title lang="pt">Vitórias Para Sempre Senna Donington Park 1993 (GP Da Europa) - Rubinho</title>
+    <desc lang="pt">A maior primeira volta de um piloto de F1 teve Ayrton Senna como protagonista e abriu uma vitória incontestável em Donington Park, na Inglaterra.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001411673_epg.jpg" />
   </programme>
-  <programme start="20261210200000 -0300" stop="20261210220000 -0300" channel="SPORTV 3">
-    <title lang="pt">Surfe - Melhores Momentos</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001297372_epg.jpg" />
-    <rating system="BR">
-      <value>1</value>
-    </rating>
+  <programme start="20261210101500 -0300" stop="20261210124500 -0300" channel="SPORTV 3">
+    <title lang="pt">Espanha x Senegal - Ao Vivo</title>
+    <desc lang="pt">Espanha e Senegal se enfrentam pela semifinal da Copa do Mundo FIFA Sub-17, no Aspire Zone, Catar.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001635966_epg.jpg" />
   </programme>
-  <programme start="20261210220000 -0300" stop="20261210222500 -0300" channel="SPORTV 3">
-    <title lang="pt">A Onda</title>
-    <desc lang="pt">Desde o seu surgimento, o surfe foi um esporte voltado para a competição. Em 2021, o esporte viveu um de seus momentos mais especiais, o surfe se tornou uma modalidade olímpica.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000113244_epg.jpg" />
-    <episode-num system="onscreen">S22 E1</episode-num>
-    <rating system="BR">
-      <value>1</value>
-    </rating>
+  <programme start="20261210124500 -0300" stop="20261210150000 -0300" channel="SPORTV 3">
+    <title lang="pt">França x Itália - Ao Vivo</title>
+    <desc lang="pt">França e Itália se enfrentam pela semifinal da Copa do Mundo FIFA Sub-17, no Aspire Zone, Catar.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001635968_epg.jpg" />
   </programme>
-  <programme start="20261210222500 -0300" stop="20261210225500 -0300" channel="SPORTV 3">
-    <title lang="pt">A Onda</title>
-    <desc lang="pt">Desde o seu surgimento, o surfe foi um esporte voltado para a competição. Em 2021, o esporte viveu um de seus momentos mais especiais, o surfe se tornou uma modalidade olímpica.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000113244_epg.jpg" />
-    <episode-num system="onscreen">S22 E2</episode-num>
-    <rating system="BR">
-      <value>1</value>
-    </rating>
+  <programme start="20261210150000 -0300" stop="20261210160000 -0300" channel="SPORTV 3">
+    <title lang="pt">Circuito Mundial De Surfe - Etapa De Pipeline - Havaí, EUA - Ao Vivo</title>
+    <desc lang="pt">As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001279160_epg.jpg" />
   </programme>
-  <programme start="20261210225500 -0300" stop="20261210235500 -0300" channel="SPORTV 3">
-    <title lang="pt">Tênis de Mesa - Equipes Mistas - Ao Vivo</title>
-    <desc lang="pt">Veja agora o Mundial de Tênis de Mesa! Show de técnica, você não pode perder!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631029_epg.jpg" />
+  <programme start="20261210160000 -0300" stop="20261210170000 -0300" channel="SPORTV 3">
+    <title lang="pt">Circuito Mundial De Surfe - Etapa De Pipeline - Havaí, EUA - Ao Vivo</title>
+    <desc lang="pt">As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001279160_epg.jpg" />
   </programme>
-  <programme start="20261210235500 -0300" stop="20261211013000 -0300" channel="SPORTV 3">
-    <title lang="pt">Tênis de Mesa - Equipes Mistas - Ao Vivo</title>
-    <desc lang="pt">Veja agora o Mundial de Tênis de Mesa! Show de técnica, você não pode perder!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631029_epg.jpg" />
+  <programme start="20261210170000 -0300" stop="20261210193000 -0300" channel="SPORTV 3">
+    <title lang="pt">Circuito Mundial De Surfe - Etapa De Pipeline - Havaí, EUA - Ao Vivo</title>
+    <desc lang="pt">As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001279160_epg.jpg" />
+  </programme>
+  <programme start="20261210193000 -0300" stop="20261210220000 -0300" channel="SPORTV 3">
+    <title lang="pt">NBB: Mogi x Flamengo - Ao Vivo</title>
+    <desc lang="pt">É o maior e melhor basquete do mundo aqui no sportv! Tá na NBB, tá no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001456205_epg.jpg" />
+  </programme>
+  <programme start="20261210220000 -0300" stop="20261210233000 -0300" channel="SPORTV 3">
+    <title lang="pt">Circuito Mundial De Surfe - Etapa De Pipeline - Havaí, EUA - Ao Vivo</title>
+    <desc lang="pt">As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001279160_epg.jpg" />
+  </programme>
+  <programme start="20261210233000 -0300" stop="20261211001500 -0300" channel="SPORTV 3">
+    <title lang="pt">Amazing Riders</title>
+    <sub-title lang="pt">O Salto Impossível</sub-title>
+    <desc lang="pt">O superatleta Caio Afeto realiza pela 1a vez o salto de base jump do topo da Cachoeira do Eldorado na Amazônia, a maior queda d'água do Brasil, com mais de 350 metros.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118450_epg.jpg" />
+    <episode-num system="onscreen">S83 E1</episode-num>
+  </programme>
+  <programme start="20261211001500 -0300" stop="20261211013000 -0300" channel="SPORTV 3">
+    <title lang="pt">Programação indisponível</title>
   </programme>
   <programme start="20261211013000 -0300" stop="20261211032500 -0300" channel="SPORTV 3">
     <title lang="pt">Surfe - Melhores Momentos - Etapa de Portugal</title>
@@ -12087,46 +12059,52 @@
     <desc lang="pt">Os maiores clubes do planeta entram em quadra em busca da glória máxima do vôlei feminino. É o Mundial de Clubes Feminino de Vôlei!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632745_epg.jpg" />
   </programme>
-  <programme start="20261209003000 -0300" stop="20261209023000 -0300" channel="SPORTV 2">
-    <title lang="pt">VT - Suzano x Montes Claros</title>
-    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632750_epg.jpg" />
+  <programme start="20261209003000 -0300" stop="20261209010000 -0300" channel="SPORTV 2">
+    <title lang="pt">Heróis do Futuro: Hugo Calderano - Tênis de Mesa Masculino</title>
+    <desc lang="pt">As futuras estrelas mirins do esporte, virtuosos e dedicados fenômenos espalhados pelo Brasil, serão colocados lado a lado daqueles que são seus maiores ídolos.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114942_epg.jpg" />
+    <episode-num system="onscreen">S9 E3</episode-num>
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20261209010000 -0300" stop="20261209014500 -0300" channel="SPORTV 2">
+    <title lang="pt">Tênis de Mesa: Lim / Shin x Calderano / Takahashi - Ao Vivo</title>
+    <desc lang="pt">Aqui no sportv você confere todas as emoções do Circuito Mundial de Tênis de Mesa.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001456205_epg.jpg" />
+  </programme>
+  <programme start="20261209014500 -0300" stop="20261209023000 -0300" channel="SPORTV 2">
+    <title lang="pt">Sem Bloqueio</title>
+    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial. Acompanhe mais um episódio, aqui no Sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000109724_epg.jpg" />
+    <episode-num system="onscreen">S81 E1</episode-num>
   </programme>
   <programme start="20261209023000 -0300" stop="20261209043000 -0300" channel="SPORTV 2">
     <title lang="pt">VT - Minas x SESC-RJ Flamengo</title>
     <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632738_epg.jpg" />
   </programme>
-  <programme start="20261209043000 -0300" stop="20261209050000 -0300" channel="SPORTV 2">
-    <title lang="pt">Sem Bloqueio - Episódio 1</title>
-    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial.</desc>
+  <programme start="20261209043000 -0300" stop="20261209063000 -0300" channel="SPORTV 2">
+    <title lang="pt">VT - Suzano x Montes Claros</title>
+    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632750_epg.jpg" />
+  </programme>
+  <programme start="20261209063000 -0300" stop="20261209070500 -0300" channel="SPORTV 2">
+    <title lang="pt">Sem Bloqueio</title>
+    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial. Acompanhe mais um episódio, aqui no Sportv!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000109724_epg.jpg" />
-    <episode-num system="onscreen">S4 E343</episode-num>
+    <episode-num system="onscreen">S86 E2</episode-num>
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209053000 -0300" channel="SPORTV 2">
-    <title lang="pt">Sem Bloqueio - Episódio 2</title>
-    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial. Acompanhe mais um episódio, aqui no sportv!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001394792_epg.jpg" />
+  <programme start="20261209070500 -0300" stop="20261209075500 -0300" channel="SPORTV 2">
+    <title lang="pt">Sem Bloqueio</title>
+    <desc lang="pt">Acompanhe os bastidores dos treinos e fora da quadra da seleção brasileira de vôlei feminina, a preparação e a trajetória na Liga das Nações e no Mundial.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000109724_epg.jpg" />
+    <episode-num system="onscreen">S87 E3</episode-num>
   </programme>
-  <programme start="20261209053000 -0300" stop="20261209063000 -0300" channel="SPORTV 2">
-    <title lang="pt">Tênis de Mesa - Ao Vivo</title>
-    <desc lang="pt">Aqui no sportv você confere todas as emoções do Circuito Mundial de Tênis de Mesa.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632723_epg.jpg" />
-  </programme>
-  <programme start="20261209063000 -0300" stop="20261209073000 -0300" channel="SPORTV 2">
-    <title lang="pt">Tênis de Mesa - Ao Vivo</title>
-    <desc lang="pt">Aqui no sportv você confere todas as emoções do Circuito Mundial de Tênis de Mesa.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632723_epg.jpg" />
-  </programme>
-  <programme start="20261209073000 -0300" stop="20261209083000 -0300" channel="SPORTV 2">
-    <title lang="pt">Tênis de Mesa - Ao Vivo</title>
-    <desc lang="pt">Aqui no sportv você confere todas as emoções do Circuito Mundial de Tênis de Mesa.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632723_epg.jpg" />
-  </programme>
-  <programme start="20261209083000 -0300" stop="20261209095000 -0300" channel="SPORTV 2">
-    <title lang="pt">Tênis de Mesa - Ao Vivo</title>
-    <desc lang="pt">Aqui no sportv você confere todas as emoções do Circuito Mundial de Tênis de Mesa.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632723_epg.jpg" />
+  <programme start="20261209075500 -0300" stop="20261209095000 -0300" channel="SPORTV 2">
+    <title lang="pt">VT - Osasco x Club Alianza Lima</title>
+    <desc lang="pt">Os maiores clubes do planeta entram em quadra em busca da glória máxima do vôlei feminino. É o Mundial de Clubes Feminino de Vôlei!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001635952_epg.jpg" />
   </programme>
   <programme start="20261209095000 -0300" stop="20261209120000 -0300" channel="SPORTV 2">
     <title lang="pt">Vakifbank Sk x Al Ahly - Ao Vivo</title>
@@ -12139,15 +12117,22 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000095780_epg.jpg" />
     <episode-num system="onscreen">S12 E343</episode-num>
   </programme>
-  <programme start="20261209132000 -0300" stop="20261209155000 -0300" channel="SPORTV 2">
+  <programme start="20261209132000 -0300" stop="20261209153000 -0300" channel="SPORTV 2">
     <title lang="pt">NEC Red Rockets Kawasaki x Club Alianza Lima - Ao Vivo</title>
     <desc lang="pt">Os maiores clubes do planeta entram em quadra em busca da glória máxima do vôlei feminino. É o Mundial de Clubes Feminino de Vôlei!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632739_epg.jpg" />
   </programme>
-  <programme start="20261209155000 -0300" stop="20261209181000 -0300" channel="SPORTV 2">
+  <programme start="20261209153000 -0300" stop="20261209160500 -0300" channel="SPORTV 2">
+    <title lang="pt">Baú do Esporte: Lendas</title>
+    <sub-title lang="pt">Falcão (futsal)</sub-title>
+    <desc lang="pt">Que tal terminar o seu dia cheio de emoção? Venha lembrar de momentos felizes, de conquistas históricas e lances espetaculares! É a Faixa Baú do Esporte, fechando a programação do SporTV!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000090152_epg.jpg" />
+    <episode-num system="onscreen">S85 E343</episode-num>
+  </programme>
+  <programme start="20261209160500 -0300" stop="20261209181000 -0300" channel="SPORTV 2">
     <title lang="pt">Alemanha x Brasil - Ao Vivo</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630585_epg.jpg" />
+    <desc lang="pt">Alemanha e Brasil jogam no Campeonato Amistoso Internacional.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001635934_epg.jpg" />
   </programme>
   <programme start="20261209181000 -0300" stop="20261209203000 -0300" channel="SPORTV 2">
     <title lang="pt">Brasília x Londrina - Ao Vivo</title>
@@ -12164,41 +12149,44 @@
     <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632735_epg.jpg" />
   </programme>
-  <programme start="20261210010000 -0300" stop="20261210030000 -0300" channel="SPORTV 2">
-    <title lang="pt">VT - Paulistano Barueri x Fluminense</title>
-    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632742_epg.jpg" />
+  <programme start="20261210010000 -0300" stop="20261210014000 -0300" channel="SPORTV 2">
+    <title lang="pt">Land Of Legends - Supremacia No Esporte</title>
+    <sub-title lang="pt">Tênis De Mesa Na China</sub-title>
+    <desc lang="pt">Não perca Olympic Channel, um programa que aborda o mundo olímpico.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118443_epg.jpg" />
+    <episode-num system="onscreen">S81 E1</episode-num>
   </programme>
-  <programme start="20261210030000 -0300" stop="20261210050000 -0300" channel="SPORTV 2">
+  <programme start="20261210014000 -0300" stop="20261210023000 -0300" channel="SPORTV 2">
+    <title lang="pt">Tênis de Mesa: Zhou Qihao x Hugo Calderano - Ao Vivo</title>
+    <desc lang="pt">Aqui no sportv você confere todas as emoções do Circuito Mundial de Tênis de Mesa.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001456205_epg.jpg" />
+  </programme>
+  <programme start="20261210023000 -0300" stop="20261210030500 -0300" channel="SPORTV 2">
+    <title lang="pt">Sem Bloqueio</title>
+    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial. Acompanhe mais um episódio, aqui no Sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000109724_epg.jpg" />
+    <episode-num system="onscreen">S82 E1</episode-num>
+  </programme>
+  <programme start="20261210030500 -0300" stop="20261210033500 -0300" channel="SPORTV 2">
+    <title lang="pt">Sem Bloqueio</title>
+    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial. Acompanhe mais um episódio, aqui no Sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000109724_epg.jpg" />
+    <episode-num system="onscreen">S83 E2</episode-num>
+  </programme>
+  <programme start="20261210033500 -0300" stop="20261210053000 -0300" channel="SPORTV 2">
     <title lang="pt">VT - Minas x SESC-RJ Flamengo</title>
     <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632738_epg.jpg" />
   </programme>
-  <programme start="20261210050000 -0300" stop="20261210053000 -0300" channel="SPORTV 2">
-    <title lang="pt">Sem Bloqueio - Episódio 1</title>
-    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000109724_epg.jpg" />
-    <episode-num system="onscreen">S5 E344</episode-num>
+  <programme start="20261210053000 -0300" stop="20261210073000 -0300" channel="SPORTV 2">
+    <title lang="pt">VT - Brasília x Londrina</title>
+    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632735_epg.jpg" />
   </programme>
-  <programme start="20261210053000 -0300" stop="20261210063000 -0300" channel="SPORTV 2">
-    <title lang="pt">Tênis de Mesa - Ao Vivo</title>
-    <desc lang="pt">Aqui no sportv você confere todas as emoções do Circuito Mundial de Tênis de Mesa.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632723_epg.jpg" />
-  </programme>
-  <programme start="20261210063000 -0300" stop="20261210073000 -0300" channel="SPORTV 2">
-    <title lang="pt">Tênis de Mesa - Ao Vivo</title>
-    <desc lang="pt">Aqui no sportv você confere todas as emoções do Circuito Mundial de Tênis de Mesa.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632723_epg.jpg" />
-  </programme>
-  <programme start="20261210073000 -0300" stop="20261210083000 -0300" channel="SPORTV 2">
-    <title lang="pt">Tênis de Mesa - Ao Vivo</title>
-    <desc lang="pt">Aqui no sportv você confere todas as emoções do Circuito Mundial de Tênis de Mesa.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632724_epg.jpg" />
-  </programme>
-  <programme start="20261210083000 -0300" stop="20261210095000 -0300" channel="SPORTV 2">
-    <title lang="pt">Tênis de Mesa - Ao Vivo</title>
-    <desc lang="pt">Aqui no sportv você confere todas as emoções do Circuito Mundial de Tênis de Mesa.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632724_epg.jpg" />
+  <programme start="20261210073000 -0300" stop="20261210095000 -0300" channel="SPORTV 2">
+    <title lang="pt">VT - Paulistano Barueri x Fluminense</title>
+    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632742_epg.jpg" />
   </programme>
   <programme start="20261210095000 -0300" stop="20261210120000 -0300" channel="SPORTV 2">
     <title lang="pt">Al Ahly x Zhetysu VC - Ao Vivo</title>
@@ -12208,8 +12196,8 @@
   <programme start="20261210120000 -0300" stop="20261210132000 -0300" channel="SPORTV 2">
     <title lang="pt">As Bicampeãs</title>
     <desc lang="pt">A série documental AS BICAMPEÃS, acompanha a história da Seleção de vôlei feminino de 2004 a 2012, quando o time brasileiro conquistou duas medalhas de ouro olímpicas inéditas.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000114959_epg.jpg" />
-    <episode-num system="onscreen">S8 E1</episode-num>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118460_epg.jpg" />
+    <episode-num system="onscreen">S10 E1</episode-num>
     <rating system="BR">
       <value>1</value>
     </rating>
@@ -12220,15 +12208,16 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632737_epg.jpg" />
   </programme>
   <programme start="20261210153000 -0300" stop="20261210160500 -0300" channel="SPORTV 2">
-    <title lang="pt">Sem Bloqueio - Episódio 1</title>
-    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial.</desc>
+    <title lang="pt">Sem Bloqueio</title>
+    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial. Acompanhe mais um episódio, aqui no Sportv!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000109724_epg.jpg" />
-    <episode-num system="onscreen">S15 E344</episode-num>
+    <episode-num system="onscreen">S85 E1</episode-num>
   </programme>
   <programme start="20261210160500 -0300" stop="20261210164000 -0300" channel="SPORTV 2">
-    <title lang="pt">Sem Bloqueio - Episódio 2</title>
-    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial. Acompanhe mais um episódio, aqui no sportv!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001394792_epg.jpg" />
+    <title lang="pt">Sem Bloqueio</title>
+    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial. Acompanhe mais um episódio, aqui no Sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000109724_epg.jpg" />
+    <episode-num system="onscreen">S86 E2</episode-num>
   </programme>
   <programme start="20261210164000 -0300" stop="20261210190000 -0300" channel="SPORTV 2">
     <title lang="pt">Vakifbank Sk x SESI-Bauru - Ao Vivo</title>
@@ -12238,15 +12227,19 @@
   <programme start="20261210190000 -0300" stop="20261210213000 -0300" channel="SPORTV 2">
     <title lang="pt">Cruzeiro x Goiás - Ao Vivo</title>
     <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632749_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001635958_epg.jpg" />
   </programme>
   <programme start="20261210213000 -0300" stop="20261210221500 -0300" channel="SPORTV 2">
-    <title lang="pt">Aquecimento sportv - Ao Vivo</title>
+    <title lang="pt">Aquecimento sportv - NFL - Minnesota Vikings x New England Patriots - Ao Vivo</title>
     <desc lang="pt">É hora de analisar. Você confere as últimas informações, escalações, análises táticas, destaques individuais e o clima dentro e fora de campo.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000113255_epg.jpg" />
-    <episode-num system="onscreen">S81 E344</episode-num>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001456205_epg.jpg" />
   </programme>
-  <programme start="20261210221500 -0300" stop="20261211005500 -0300" channel="SPORTV 2">
+  <programme start="20261210221500 -0300" stop="20261210231500 -0300" channel="SPORTV 2">
+    <title lang="pt">NFL: Minnesota Vikings x New England Patriots - Ao Vivo</title>
+    <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. ...</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632721_epg.jpg" />
+  </programme>
+  <programme start="20261210231500 -0300" stop="20261211005500 -0300" channel="SPORTV 2">
     <title lang="pt">NFL: Minnesota Vikings x New England Patriots - Ao Vivo</title>
     <desc lang="pt">Não é só uma liga. É paixão, intensidade e espetáculo. Toda jogada é uma aula de estratégia, todo lance é emoção. O maior show do esporte agora tem casa no Brasil. É o sportv na NFL. ...</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632721_epg.jpg" />
@@ -12738,10 +12731,15 @@
     <desc lang="pt">Cruzeiro e Internacional jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Mineirão, em Belo Horizonte (MG).</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629265_epg.jpg" />
   </programme>
-  <programme start="20261209060000 -0300" stop="20261209073000 -0300" channel="SPORTV">
+  <programme start="20261209060000 -0300" stop="20261209070000 -0300" channel="SPORTV">
     <title lang="pt">VT - Grêmio x Palmeiras</title>
     <desc lang="pt">Grêmio e Palmeiras se enfrentam pela final da Copa do Brasil no estádio Mané Garrincha.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632710_epg.jpg" />
+  </programme>
+  <programme start="20261209070000 -0300" stop="20261209073000 -0300" channel="SPORTV">
+    <title lang="pt">VT - Santos x Botafogo</title>
+    <desc lang="pt">Santos e Botafogo jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Vila Belmiro, em Santos (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629264_epg.jpg" />
   </programme>
   <programme start="20261209073000 -0300" stop="20261209083000 -0300" channel="SPORTV">
     <title lang="pt">Troca de Passes</title>
@@ -12755,22 +12753,16 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000071215_epg.jpg" />
     <episode-num system="onscreen">S88 E343</episode-num>
   </programme>
-  <programme start="20261209100000 -0300" stop="20261209121500 -0300" channel="SPORTV">
+  <programme start="20261209100000 -0300" stop="20261209123000 -0300" channel="SPORTV">
     <title lang="pt">Redação sportv - Ao Vivo</title>
-    <desc lang="pt">Acompanhe as informações diárias sobre o esporte no Brasil e no mundo. Marcelo Barreto recebe jornalistas convidados no estúdio e conta com a participação de correspondentes internacionais.</desc>
+    <desc lang="pt">Acompanhe as informações diárias de uma maneira descontraída sobre o esporte no Brasil e no mundo, jornalistas convidados no estúdio e conta com a participação de correspondentes internacionais com Marcelo Barreto.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000071216_epg.jpg" />
     <episode-num system="onscreen">S80 E343</episode-num>
   </programme>
-  <programme start="20261209121500 -0300" stop="20261209130000 -0300" channel="SPORTV">
-    <title lang="pt">Tá On - Ao Vivo</title>
-    <desc lang="pt">Confira o que está acontecendo nos esportes de maneira breve e bem humorada, esteja ligado nos memes, trends, e tudo sobre o sobre o esporte.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000109602_epg.jpg" />
-    <episode-num system="onscreen">S82 E343</episode-num>
-  </programme>
-  <programme start="20261209130000 -0300" stop="20261209140000 -0300" channel="SPORTV">
-    <title lang="pt">Aquecimento sportv - Globoplay - Ao Vivo</title>
-    <desc lang="pt">É hora de analisar. Você confere as últimas informações, escalações, análises táticas, destaques individuais e o clima dentro e fora de campo.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627124_epg.jpg" />
+  <programme start="20261209123000 -0300" stop="20261209140000 -0300" channel="SPORTV">
+    <title lang="pt">Aquecimento sportv - Mundial de Clubes - Palmeiras x Toluca - Ao Vivo</title>
+    <desc lang="pt">Palmeiras e Toluca jogam pela 2ª fase da Copa Intercontinental da FIFA.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001456205_epg.jpg" />
   </programme>
   <programme start="20261209140000 -0300" stop="20261209160000 -0300" channel="SPORTV">
     <title lang="pt">Palmeiras x Toluca - Ao Vivo</title>
@@ -12836,13 +12828,13 @@
   </programme>
   <programme start="20261210020000 -0300" stop="20261210030000 -0300" channel="SPORTV">
     <title lang="pt">VT - Bragantino x Ferroviária</title>
-    <desc lang="pt">Bragantino e Ferroviária jogam a rodada de ida da Semifinalª fase do Campeonato Paulista Feminino, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632713_epg.jpg" />
+    <desc lang="pt">Bragantino e Ferroviária jogam a rodada de volta da Semifinalª fase do Campeonato Paulista Feminino, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634107_epg.jpg" />
   </programme>
   <programme start="20261210030000 -0300" stop="20261210040000 -0300" channel="SPORTV">
     <title lang="pt">VT - Palmeiras x Atlético-MG</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001627478_epg.jpg" />
+    <desc lang="pt">Confira mais um jogão da Copa do Brasil de Futebol Sub-20.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001635923_epg.jpg" />
   </programme>
   <programme start="20261210040000 -0300" stop="20261210043000 -0300" channel="SPORTV">
     <title lang="pt">VT - Santos x Botafogo</title>
@@ -12859,10 +12851,15 @@
     <desc lang="pt">Palmeiras e Toluca jogam pela 2ª fase da Copa Intercontinental da FIFA.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632711_epg.jpg" />
   </programme>
-  <programme start="20261210060000 -0300" stop="20261210073000 -0300" channel="SPORTV">
+  <programme start="20261210060000 -0300" stop="20261210070000 -0300" channel="SPORTV">
     <title lang="pt">VT - Bragantino x Ferroviária</title>
-    <desc lang="pt">Bragantino e Ferroviária jogam a rodada de ida da Semifinalª fase do Campeonato Paulista Feminino, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632713_epg.jpg" />
+    <desc lang="pt">Bragantino e Ferroviária jogam a rodada de volta da Semifinalª fase do Campeonato Paulista Feminino, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634107_epg.jpg" />
+  </programme>
+  <programme start="20261210070000 -0300" stop="20261210073000 -0300" channel="SPORTV">
+    <title lang="pt">VT - Cruzeiro x Internacional</title>
+    <desc lang="pt">Cruzeiro e Internacional jogam pela 38ª rodada do Segundo Turno do Campeonato Brasileirão, no Mineirão, em Belo Horizonte (MG).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001629265_epg.jpg" />
   </programme>
   <programme start="20261210073000 -0300" stop="20261210083000 -0300" channel="SPORTV">
     <title lang="pt">Troca de Passes</title>
@@ -12878,7 +12875,7 @@
   </programme>
   <programme start="20261210100000 -0300" stop="20261210121500 -0300" channel="SPORTV">
     <title lang="pt">Redação sportv - Ao Vivo</title>
-    <desc lang="pt">Acompanhe as informações diárias sobre o esporte no Brasil e no mundo. Marcelo Barreto recebe jornalistas convidados no estúdio e conta com a participação de correspondentes internacionais.</desc>
+    <desc lang="pt">Acompanhe as informações diárias de uma maneira descontraída sobre o esporte no Brasil e no mundo, jornalistas convidados no estúdio e conta com a participação de correspondentes internacionais com Marcelo Barreto.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000071216_epg.jpg" />
     <episode-num system="onscreen">S80 E344</episode-num>
   </programme>
@@ -12920,8 +12917,8 @@
   </programme>
   <programme start="20261210184500 -0300" stop="20261210210000 -0300" channel="SPORTV">
     <title lang="pt">São Paulo x Palmeiras - Ao Vivo</title>
-    <desc lang="pt">São Paulo e Palmeiras jogam a rodada de volta da Semifinal fase do Campeonato Paulista Feminino, na Arena Barueri, em Barueri (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631924_epg.jpg" />
+    <desc lang="pt">São Paulo e Palmeiras jogam a rodada de ida da Semifinalª fase do Campeonato Paulista Feminino, no Brinco de Ouro, em Campinas (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634108_epg.jpg" />
   </programme>
   <programme start="20261210210000 -0300" stop="20261210220000 -0300" channel="SPORTV">
     <title lang="pt">Troca de Passes - Ao Vivo</title>
@@ -12943,13 +12940,13 @@
   </programme>
   <programme start="20261210223000 -0300" stop="20261210233000 -0300" channel="SPORTV">
     <title lang="pt">VT - Bragantino x Ferroviária</title>
-    <desc lang="pt">Bragantino e Ferroviária jogam a rodada de ida da Semifinalª fase do Campeonato Paulista Feminino, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632713_epg.jpg" />
+    <desc lang="pt">Bragantino e Ferroviária jogam a rodada de volta da Semifinalª fase do Campeonato Paulista Feminino, no Cícero de Souza Marques, em Bragança Paulista (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634107_epg.jpg" />
   </programme>
   <programme start="20261210233000 -0300" stop="20261211003000 -0300" channel="SPORTV">
     <title lang="pt">VT - São Paulo x Palmeiras</title>
-    <desc lang="pt">São Paulo e Palmeiras jogam a rodada de volta da Semifinal fase do Campeonato Paulista Feminino, na Arena Barueri, em Barueri (SP).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001632714_epg.jpg" />
+    <desc lang="pt">São Paulo e Palmeiras jogam a rodada de ida da Semifinalª fase do Campeonato Paulista Feminino, no Brinco de Ouro, em Campinas (SP).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001634109_epg.jpg" />
   </programme>
   <programme start="20261211003000 -0300" stop="20261211013000 -0300" channel="SPORTV">
     <title lang="pt">Copa do Brasil de Futebol Sub-20</title>
