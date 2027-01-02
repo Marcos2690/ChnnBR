@@ -84,7 +84,6 @@
     <display-name lang="pt">SPORTV 3</display-name>
     <icon src="https://www.clarotvmais.com.br/img/channels/sportv_3.png" />
     <icon src="https://www.clarotvmais.com.br/img/channels/sportv.png" />
-    <icon src="https://www.clarotvmais.com.br/img/channels/sportv.png" />
     <url>http://www.clarotvmais.com.br</url>
   </channel>
   <channel id="SPORTV 2">
@@ -2611,16 +2610,6 @@
     <desc lang="pt">Seja bem-vindo ao mundo da principal categoria do automobilismo mundial. Acompanhe os bastidores, as principais notícias e o debate sobre as principais questões que envolvem o badalado e milionário circo da Fórmula 1.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000368514_epg.jpg" />
   </programme>
-  <programme start="20261231211500 -0300" stop="20261231213000 -0300" channel="ESPN 3">
-    <title lang="pt">Futebol Americano Universitário - Ao Vivo</title>
-    <desc lang="pt">Acompanhe, nos canais ESPN, o melhor do futebol americano universitário. Duelos entre grandes equipes e o surgimento das futuras estrelas da NFL.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000250169_epg.jpg" />
-  </programme>
-  <programme start="20261231213000 -0300" stop="20261231223000 -0300" channel="ESPN 3">
-    <title lang="pt">Baylor x Missouri - Ao Vivo</title>
-    <desc lang="pt">As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor liga de futebol americano do mundo.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001637975_epg.jpg" />
-  </programme>
   <programme start="20261231223000 -0300" stop="20270101010000 -0300" channel="ESPN 3">
     <title lang="pt">Baylor x Missouri - Ao Vivo</title>
     <desc lang="pt">As futuras estrelas da NFL começam a brilhar nos campos universitários dos Estados Unidos! Assista aos jogos e descubra de quais equipes vão sair os próximos destaques da melhor liga de futebol americano do mundo.</desc>
@@ -3260,6 +3249,140 @@
     <title lang="pt">VT - Tênis: United Cup: Quartas-de-Final</title>
     <desc lang="pt">Sinopse não disponível.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001638005_epg.jpg" />
+  </programme>
+  <programme start="20270107013000 -0300" stop="20270107020000 -0300" channel="ESPN 3">
+    <title lang="pt">Show da Rodada do Italiano</title>
+    <desc lang="pt">O melhor resumo dos gols da Série A italiana logo depois de cada partida.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000081495_epg.jpg" />
+    <episode-num system="onscreen">S81 E7</episode-num>
+  </programme>
+  <programme start="20270107020000 -0300" stop="20270107023500 -0300" channel="ESPN 3">
+    <title lang="pt">Show da Rodada da EFL</title>
+    <desc lang="pt">Assista a todos os destaques de todas as partidas da rodada da 2ª Divisão do futebol da Inglaterra.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115128_epg.jpg" />
+    <episode-num system="onscreen">S82 E7</episode-num>
+  </programme>
+  <programme start="20270107023500 -0300" stop="20270107033000 -0300" channel="ESPN 3">
+    <title lang="pt">Inside the NBA - Ao Vivo</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117536_epg.jpg" />
+    <episode-num system="onscreen">S82 E7</episode-num>
+  </programme>
+  <programme start="20270107033000 -0300" stop="20270107043000 -0300" channel="ESPN 3">
+    <title lang="pt">Sportscenter Americano - Ao Vivo</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S83 E7</episode-num>
+  </programme>
+  <programme start="20270107043000 -0300" stop="20270107053000 -0300" channel="ESPN 3">
+    <title lang="pt">Sportscenter Americano - Ao Vivo</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S84 E7</episode-num>
+  </programme>
+  <programme start="20270107053000 -0300" stop="20270107060000 -0300" channel="ESPN 3">
+    <title lang="pt">Especial Indycar: O Futuro Começa Agora: A Batalha Pela Vice-liderança</title>
+    <desc lang="pt">A IndyCar é uma das categorias mais importantes do automobilismo dos Estados Unidos.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636437_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107060000 -0300" stop="20270107070000 -0300" channel="ESPN 3">
+    <title lang="pt">Sportscenter</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S86 E7</episode-num>
+  </programme>
+  <programme start="20270107070000 -0300" stop="20270107080000 -0300" channel="ESPN 3">
+    <title lang="pt">Sportscenter</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S87 E7</episode-num>
+  </programme>
+  <programme start="20270107080000 -0300" stop="20270107090000 -0300" channel="ESPN 3">
+    <title lang="pt">VT - NFL: Philadelphia Eagles x San Francisco 49ers</title>
+    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001642085_epg.jpg" />
+  </programme>
+  <programme start="20270107090000 -0300" stop="20270107100000 -0300" channel="ESPN 3">
+    <title lang="pt">Sportscenter Americano - Ao Vivo</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S89 E7</episode-num>
+  </programme>
+  <programme start="20270107100000 -0300" stop="20270107120000 -0300" channel="ESPN 3">
+    <title lang="pt">VT - Juventus x Torino</title>
+    <desc lang="pt">Juventus e Torino jogam pela 18ª rodada do Primeiro Turno do Campeonato Italiano, no Allianz Stadium, em Turim, Itália.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001637861_epg.jpg" />
+  </programme>
+  <programme start="20270107120000 -0300" stop="20270107123000 -0300" channel="ESPN 3">
+    <title lang="pt">Especial Indycar: O Futuro Começa Agora: A Batalha Pela Vice-liderança</title>
+    <desc lang="pt">A IndyCar é uma das categorias mais importantes do automobilismo dos Estados Unidos.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636437_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107123000 -0300" stop="20270107145500 -0300" channel="ESPN 3">
+    <title lang="pt">VT - NBA: Oklahoma City Thunder x Philadelphia 76ers</title>
+    <desc lang="pt">As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001637802_epg.jpg" />
+  </programme>
+  <programme start="20270107145500 -0300" stop="20270107170000 -0300" channel="ESPN 3">
+    <title lang="pt">Castellon x Betis - Ao Vivo</title>
+    <desc lang="pt">Castellon e Betis se enfrentam pelas oitavas da Copa do Rei em rodada única, no estádio Municipal de Castalia.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001642098_epg.jpg" />
+  </programme>
+  <programme start="20270107170000 -0300" stop="20270107190000 -0300" channel="ESPN 3">
+    <title lang="pt">VT - Tênis: United Cup: Quartas-de-Final</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001638005_epg.jpg" />
+  </programme>
+  <programme start="20270107190000 -0300" stop="20270107200000 -0300" channel="ESPN 3">
+    <title lang="pt">Yaras, as Guerreiras do Brasil</title>
+    <sub-title lang="pt">A Gente Só Está Aqui Porque Alguém Começou</sub-title>
+    <desc lang="pt">A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus personagens.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001500477_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107200000 -0300" stop="20270107210000 -0300" channel="ESPN 3">
+    <title lang="pt">Yaras, as Guerreiras do Brasil</title>
+    <sub-title lang="pt">Por Um Lugar na Terra do Rugby</sub-title>
+    <desc lang="pt">A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus personagens.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001513633_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107210000 -0300" stop="20270107220000 -0300" channel="ESPN 3">
+    <title lang="pt">Yaras, as Guerreiras do Brasil</title>
+    <sub-title lang="pt">O Sonho Virou Real</sub-title>
+    <desc lang="pt">A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus personagens.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001524848_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107220000 -0300" stop="20270107230000 -0300" channel="ESPN 3">
+    <title lang="pt">Yaras, as Guerreiras do Brasil</title>
+    <sub-title lang="pt">Só Vai</sub-title>
+    <desc lang="pt">A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus personagens.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001538131_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107230000 -0300" stop="20270108000000 -0300" channel="ESPN 3">
+    <title lang="pt">Yaras, as Guerreiras do Brasil</title>
+    <sub-title lang="pt">Não é o Fim! É Só o Começo!</sub-title>
+    <desc lang="pt">A faixa dedicada a documentários produzidos pela ESPN em parceria com grandes produtoras nacionais e internacionais. Um mergulho profundo na história do esporte e em seus personagens.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001538132_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
   </programme>
   <programme start="20270101000000 -0300" stop="20270101020000 -0300" channel="ESPN 4">
     <title lang="pt">VT - Newcastle x Nottingham Forest</title>
@@ -6340,11 +6463,6 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078876_epg.jpg" />
     <episode-num system="onscreen">S83 E7</episode-num>
   </programme>
-  <programme start="20261231220000 -0300" stop="20270101000000 -0300" channel="PREMIERE 2 HD">
-    <title lang="pt">Com o PREMIERE dá jogo!</title>
-    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
-  </programme>
   <programme start="20270101000000 -0300" stop="20270101020000 -0300" channel="PREMIERE 2 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
@@ -6645,7 +6763,122 @@
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
   </programme>
-  <programme start="20261231220000 -0300" stop="20270101000000 -0300" channel="PREMIERE 3 HD">
+  <programme start="20270106000000 -0300" stop="20270106020000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270106020000 -0300" stop="20270106040000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270106040000 -0300" stop="20270106060000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270106060000 -0300" stop="20270106080000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270106080000 -0300" stop="20270106100000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270106100000 -0300" stop="20270106120000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270106120000 -0300" stop="20270106140000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270106140000 -0300" stop="20270106160000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270106160000 -0300" stop="20270106180000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270106180000 -0300" stop="20270106190000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270106190000 -0300" stop="20270106220000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270106220000 -0300" stop="20270107000000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107000000 -0300" stop="20270107020000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107020000 -0300" stop="20270107040000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107040000 -0300" stop="20270107060000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107060000 -0300" stop="20270107080000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107080000 -0300" stop="20270107100000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107100000 -0300" stop="20270107120000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107120000 -0300" stop="20270107140000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107140000 -0300" stop="20270107160000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107160000 -0300" stop="20270107180000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107180000 -0300" stop="20270107200000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107200000 -0300" stop="20270107220000 -0300" channel="PREMIERE 2 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107220000 -0300" stop="20270108000000 -0300" channel="PREMIERE 2 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
@@ -7010,7 +7243,62 @@
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
   </programme>
-  <programme start="20261231220000 -0300" stop="20270101000000 -0300" channel="PREMIERE 4 HD">
+  <programme start="20270107000000 -0300" stop="20270107020000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107020000 -0300" stop="20270107040000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107040000 -0300" stop="20270107060000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107060000 -0300" stop="20270107080000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107080000 -0300" stop="20270107100000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107100000 -0300" stop="20270107120000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107120000 -0300" stop="20270107140000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107140000 -0300" stop="20270107160000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107160000 -0300" stop="20270107180000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107180000 -0300" stop="20270107200000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107200000 -0300" stop="20270107220000 -0300" channel="PREMIERE 3 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107220000 -0300" stop="20270108000000 -0300" channel="PREMIERE 3 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
@@ -7371,6 +7659,66 @@
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
   </programme>
   <programme start="20270106220000 -0300" stop="20270107000000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107000000 -0300" stop="20270107020000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107020000 -0300" stop="20270107040000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107040000 -0300" stop="20270107060000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107060000 -0300" stop="20270107080000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107080000 -0300" stop="20270107100000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107100000 -0300" stop="20270107120000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107120000 -0300" stop="20270107140000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107140000 -0300" stop="20270107160000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107160000 -0300" stop="20270107180000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107180000 -0300" stop="20270107200000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107200000 -0300" stop="20270107220000 -0300" channel="PREMIERE 4 HD">
+    <title lang="pt">Com o PREMIERE dá jogo!</title>
+    <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
+  </programme>
+  <programme start="20270107220000 -0300" stop="20270108000000 -0300" channel="PREMIERE 4 HD">
     <title lang="pt">Com o PREMIERE dá jogo!</title>
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
@@ -8635,32 +8983,6 @@
     <desc lang="pt">Com o PREMIERE dá jogo! Acesse o canal 250 e seja assinante!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000996993_epg.jpg" />
   </programme>
-  <programme start="20261231213000 -0300" stop="20261231214000 -0300" channel="REDE TV! São Paulo">
-    <title lang="pt">Rapidinhas da Fama</title>
-    <desc lang="pt">RAPIDINHAS DA FAMA é a sua dose diária de diversão. É conteúdo rápido, leve e informativo.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001354440_epg.jpg" />
-    <rating system="BR">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261231214000 -0300" stop="20261231230000 -0300" channel="REDE TV! São Paulo">
-    <title lang="pt">TV Fama</title>
-    <desc lang="pt">Seu acesso às festas mais badaladas, aos bastidores dos eventos exclusivos e às casas dos mais ricos e famosos. O que acontece no mundo da moda, beleza, estilo e comportamento de um jeito único.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082877_epg.jpg" />
-    <episode-num system="onscreen">S21 E365</episode-num>
-    <rating system="BR">
-      <value>10</value>
-    </rating>
-  </programme>
-  <programme start="20261231230000 -0300" stop="20270101000000 -0300" channel="REDE TV! São Paulo">
-    <title lang="pt">Te Peguei</title>
-    <desc lang="pt">Programa de pegadinhas, brincadeiras entre atores e a população na rua.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000070838_epg.jpg" />
-    <episode-num system="onscreen">S23 E365</episode-num>
-    <rating system="BR">
-      <value>10</value>
-    </rating>
-  </programme>
   <programme start="20270101000000 -0300" stop="20270101003000 -0300" channel="REDE TV! São Paulo">
     <title lang="pt">Leitura Dinâmica</title>
     <desc lang="pt">Com originalidade e muita informação, o LEITURA DINÂMICA apresenta o que foi destaque no dia e o que será manchete amanhã. O jornal aborda ainda o universo da moda e cultura.</desc>
@@ -9586,6 +9908,148 @@
     <episode-num system="onscreen">S22 E6</episode-num>
     <rating system="BR">
       <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20270107000000 -0300" stop="20270107003000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Leitura Dinâmica</title>
+    <desc lang="pt">Com originalidade e muita informação, o LEITURA DINÂMICA apresenta o que foi destaque no dia e o que será manchete amanhã. O jornal aborda ainda o universo da moda e cultura.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082124_epg.jpg" />
+    <episode-num system="onscreen">S80 E7</episode-num>
+  </programme>
+  <programme start="20270107003000 -0300" stop="20270107030000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Madrugada Animada</title>
+    <desc lang="pt">Programa humorístico com esquetes divertidas, pegadinhas e trolagens, que irão fazer sua MADRUGADA ANIMADA.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115490_epg.jpg" />
+    <rating system="BR">
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20270107030000 -0300" stop="20270107050000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Igreja da Graça No Seu Lar</title>
+    <desc lang="pt">Cultos realizados com ensinamentos bíblicos, louvor e adoração.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000098146_epg.jpg" />
+    <episode-num system="onscreen">S3 E7</episode-num>
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107050000 -0300" stop="20270107083000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Igreja Internacional da Graça de Deus</title>
+    <desc lang="pt">Acompanhe a programação da Igreja Internacional da Graça de Deus.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000088510_epg.jpg" />
+    <episode-num system="onscreen">S5 E7</episode-num>
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107083000 -0300" stop="20270107093000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Igreja Universal do Reino de Deus</title>
+    <desc lang="pt">Acompanhe momentos de fé proporcionados pela Igreja Universal do Reino de Deus.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000087781_epg.jpg" />
+    <episode-num system="onscreen">S8 E7</episode-num>
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107093000 -0300" stop="20270107100000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">RedeTV! Notícias - 1ª Edição</title>
+    <desc lang="pt">Com apresentação de Marcela Marcos, o jornalístico traz de uma forma bem dinâmica e analítica um resumo das principais notícias do dia do Brasil e do mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118797_epg.jpg" />
+    <episode-num system="onscreen">S89 E7</episode-num>
+  </programme>
+  <programme start="20270107100000 -0300" stop="20270107103000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">RedeTV! Notícias - 1ª Edição Nacional</title>
+    <desc lang="pt">Com apresentação de Marcela Marcos, o jornalístico traz de uma forma bem dinâmica e analítica um resumo das principais notícias do dia do Brasil e do mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118797_epg.jpg" />
+    <episode-num system="onscreen">S80 E7</episode-num>
+  </programme>
+  <programme start="20270107103000 -0300" stop="20270107120000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Fica Com a Gente</title>
+    <desc lang="pt">O programa FICA COM A GENTE seá voltado para a culinária, onde diariamente o Chef Edu Guedes irá preparar receitas práticas com a finalidade de entreter e ensinar seus telepectadores.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115138_epg.jpg" />
+    <episode-num system="onscreen">S10 E7</episode-num>
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107120000 -0300" stop="20270107130000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Bola na Rede</title>
+    <desc lang="pt">O jornalista Marcio Spimpolo comanda uma equipe que não tem medo de entrar nos assuntos mais quentes do esporte. Guilherme Pallesi, Marcos Assunção, Iara Oliveira e Fernando Fontana deixam o torcedor antenado com tudo que rola.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082125_epg.jpg" />
+    <episode-num system="onscreen">S82 E7</episode-num>
+  </programme>
+  <programme start="20270107130000 -0300" stop="20270107150000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Igreja Universal do Reino de Deus</title>
+    <desc lang="pt">Acompanhe momentos de fé proporcionados pela Igreja Universal do Reino de Deus.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000087781_epg.jpg" />
+    <episode-num system="onscreen">S13 E7</episode-num>
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107150000 -0300" stop="20270107170000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">A Tarde é Sua</title>
+    <desc lang="pt">Mais do que entreter, Sonia Abrão mantém você em dia com os fatos mais relevantes do mundo dos famosos e as principais novidades do dia. Tudo em uma roda de conversa descontraída, com a linguagem simples e opinião forte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082872_epg.jpg" />
+    <episode-num system="onscreen">S15 E7</episode-num>
+    <rating system="BR">
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20270107170000 -0300" stop="20270107180000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Igreja Universal do Reino de Deus</title>
+    <desc lang="pt">Acompanhe momentos de fé proporcionados pela Igreja Universal do Reino de Deus.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000087781_epg.jpg" />
+    <episode-num system="onscreen">S17 E7</episode-num>
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107180000 -0300" stop="20270107193000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">RedeTV! Notícias - 2ª Edição</title>
+    <desc lang="pt">Apresentado por Willian Kury, o jornalístico da tarde traz uma análise completa das principais notícias do dia. Com destaque para as movimentações políticas em Brasília.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118797_epg.jpg" />
+    <episode-num system="onscreen">S88 E7</episode-num>
+  </programme>
+  <programme start="20270107193000 -0300" stop="20270107203000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">RedeTV! News</title>
+    <desc lang="pt">Apresentado por Amanda Klein e Augusto Xavier, o REDETV! NEWS traz as principais notícias do dia, com análises políticas e econômicas, além de reportagens especiais com repórteres de todo o Brasil e do mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000078149_epg.jpg" />
+    <episode-num system="onscreen">S89 E7</episode-num>
+  </programme>
+  <programme start="20270107203000 -0300" stop="20270107213000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Igreja Internacional da Graça de Deus</title>
+    <desc lang="pt">Acompanhe a programação da Igreja Internacional da Graça de Deus.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000088510_epg.jpg" />
+    <episode-num system="onscreen">S20 E7</episode-num>
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme start="20270107213000 -0300" stop="20270107214000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Rapidinhas da Fama</title>
+    <desc lang="pt">RAPIDINHAS DA FAMA é a sua dose diária de diversão. É conteúdo rápido, leve e informativo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001354440_epg.jpg" />
+    <rating system="BR">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270107214000 -0300" stop="20270107230000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">TV Fama</title>
+    <desc lang="pt">Seu acesso às festas mais badaladas, aos bastidores dos eventos exclusivos e às casas dos mais ricos e famosos. O que acontece no mundo da moda, beleza, estilo e comportamento de um jeito único.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082877_epg.jpg" />
+    <episode-num system="onscreen">S21 E7</episode-num>
+    <rating system="BR">
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20270107230000 -0300" stop="20270108000000 -0300" channel="REDE TV! São Paulo">
+    <title lang="pt">Dinheiro Na Conta</title>
+    <desc lang="pt">A cada episódio, Nath mergulha na rotina de pessoas reais que enfrentam dificuldades para organizar as finanças.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119385_epg.jpg" />
+    <episode-num system="onscreen">S23 E7</episode-num>
+    <rating system="BR">
+      <value>1</value>
     </rating>
   </programme>
   <programme start="20261231235300 -0300" stop="20270101024200 -0300" channel="SPACE HD">
@@ -10833,11 +11297,6 @@
   <programme start="20270107020600 -0300" stop="20270107235900 -0300" channel="SPACE HD">
     <title lang="pt">Programação indisponível</title>
   </programme>
-  <programme start="20261231212000 -0300" stop="20261231234500 -0300" channel="SPORTV 3">
-    <title lang="pt">Fórmula 1 - GP da Holanda</title>
-    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001513666_epg.jpg" />
-  </programme>
   <programme start="20261231234500 -0300" stop="20270101014500 -0300" channel="SPORTV 3">
     <title lang="pt">Fórmula 1 - GP de São Paulo</title>
     <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada.</desc>
@@ -11322,10 +11781,69 @@
     <desc lang="pt">Acompanhe a Diamond League, uma das principais competições de atletismo com grandes nomes do esporte.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001531542_epg.jpg" />
   </programme>
-  <programme start="20261231213000 -0300" stop="20261231233000 -0300" channel="SPORTV 2">
-    <title lang="pt">Diamond League - 12ª Etapa - Lausanne, Suiça</title>
-    <desc lang="pt">Acompanhe a Diamond League, uma das principais competições de atletismo com grandes nomes do esporte.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001502070_epg.jpg" />
+  <programme start="20270107004500 -0300" stop="20270107083000 -0300" channel="SPORTV 3">
+    <title lang="pt">Ginástica Rítmica - Finais - Frankfurt, Alemanha</title>
+    <desc lang="pt">As maiores atletas da Ginástica se encontram na Copa do mundo de Ginástica e você acompanha aqui no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001498799_epg.jpg" />
+  </programme>
+  <programme start="20270107083000 -0300" stop="20270107090500 -0300" channel="SPORTV 3">
+    <title lang="pt">Além do Salto</title>
+    <desc lang="pt">Os resultados dos Jogos Olímpicos de Paris 24 levaram a ginástica artística feminina brasileira ao topo do esporte mundial. Tal qual uma final de Copa do Mundo, o país parou para torcer por Rebeca Andrade, Jade Barbosa.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118551_epg.jpg" />
+    <episode-num system="onscreen">S88 E1</episode-num>
+  </programme>
+  <programme start="20270107090500 -0300" stop="20270107094000 -0300" channel="SPORTV 3">
+    <title lang="pt">Além do Salto</title>
+    <desc lang="pt">Os resultados dos Jogos Olímpicos de Paris 24 levaram a ginástica artística feminina brasileira ao topo do esporte mundial. Tal qual uma final de Copa do Mundo, o país parou para torcer por Rebeca Andrade, Jade Barbosa.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118551_epg.jpg" />
+    <episode-num system="onscreen">S89 E2</episode-num>
+  </programme>
+  <programme start="20270107094000 -0300" stop="20270107101500 -0300" channel="SPORTV 3">
+    <title lang="pt">Além do Salto</title>
+    <desc lang="pt">Os resultados dos Jogos Olímpicos de Paris 24 levaram a ginástica artística feminina brasileira ao topo do esporte mundial. Tal qual uma final de Copa do Mundo, o país parou para torcer por Rebeca Andrade, Jade Barbosa.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118551_epg.jpg" />
+    <episode-num system="onscreen">S89 E3</episode-num>
+  </programme>
+  <programme start="20270107101500 -0300" stop="20270107120000 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP do Azerbaijão</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001551932_epg.jpg" />
+  </programme>
+  <programme start="20270107120000 -0300" stop="20270107140000 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP de São Paulo</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001604948_epg.jpg" />
+  </programme>
+  <programme start="20270107140000 -0300" stop="20270107155000 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP de Abi Dhabi</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, tá no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630996_epg.jpg" />
+  </programme>
+  <programme start="20270107155000 -0300" stop="20270107183000 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP da Cidade do México</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001593967_epg.jpg" />
+  </programme>
+  <programme start="20270107183000 -0300" stop="20270107203000 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP do Catar</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada. Tá na Fórmula 1, ta no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001626359_epg.jpg" />
+  </programme>
+  <programme start="20270107203000 -0300" stop="20270107223000 -0300" channel="SPORTV 3">
+    <title lang="pt">Fórmula 1 - GP do EUA</title>
+    <desc lang="pt">Os melhores pilotos do mundo aceleram rumo à vitória em mais uma etapa da temporada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001586450_epg.jpg" />
+  </programme>
+  <programme start="20270107223000 -0300" stop="20270107230000 -0300" channel="SPORTV 3">
+    <title lang="pt">Lendas - Ayrton Senna</title>
+    <desc lang="pt">Quer reviver aquele jogo inesquecível? Saber o que seu ídolo sentiu na hora do gol decisivo? O Baú do Esporte traz diariamente os grandes momentos e personagens que marcaram a história esportiva do Brasil e do mundo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000118542_epg.jpg" />
+    <episode-num system="onscreen">S82 E7</episode-num>
+  </programme>
+  <programme start="20270107230000 -0300" stop="20270108010000 -0300" channel="SPORTV 3">
+    <title lang="pt">Surfe - Melhores Momentos - Etapa de Filipinas</title>
+    <desc lang="pt">As maiores emoções do Circuito Mundial de Surfe, você acompanha aqui no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001626375_epg.jpg" />
   </programme>
   <programme start="20261231233000 -0300" stop="20270101014000 -0300" channel="SPORTV 2">
     <title lang="pt">Diamond League - 13ª Etapa - Silésia, Polônia</title>
@@ -11731,6 +12249,67 @@
     <title lang="pt">VT - Brusque x Sesi-Bauru</title>
     <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001638519_epg.jpg" />
+  </programme>
+  <programme start="20270107012500 -0300" stop="20270107032500 -0300" channel="SPORTV 2">
+    <title lang="pt">VT - Norde Vôlei x Minas</title>
+    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001638517_epg.jpg" />
+  </programme>
+  <programme start="20270107032500 -0300" stop="20270107052500 -0300" channel="SPORTV 2">
+    <title lang="pt">VT - Minas x Praia Clube</title>
+    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001446004_epg.jpg" />
+  </programme>
+  <programme start="20270107052500 -0300" stop="20270107074500 -0300" channel="SPORTV 2">
+    <title lang="pt">VT - São José x Suzano</title>
+    <desc lang="pt">Aqui é a casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001638514_epg.jpg" />
+  </programme>
+  <programme start="20270107074500 -0300" stop="20270107095000 -0300" channel="SPORTV 2">
+    <title lang="pt">VT - Osasco x Praia Clube</title>
+    <desc lang="pt">A maior liga de vôlei feminino do país está de volta! No sportv, cada saque, cada bloqueio e cada ponto são pura emoção.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001638518_epg.jpg" />
+  </programme>
+  <programme start="20270107095000 -0300" stop="20270107130500 -0300" channel="SPORTV 2">
+    <title lang="pt">VT - Campinas x Cruzeiro</title>
+    <desc lang="pt">Não perca a Supercopa Masculina de Vôlei no sportv! As melhores equipes em uma disputa emocionante. Tá no coração, tá no sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001582714_epg.jpg" />
+  </programme>
+  <programme start="20270107130500 -0300" stop="20270107151500 -0300" channel="SPORTV 2">
+    <title lang="pt">VT - Minas x Praia Clube</title>
+    <desc lang="pt">Aqui é casa do vôlei e aqui você pode ficar a vontade pra acompanhar as grandes estrelas com aquela transmissão que você já conhece! A Superliga tá em casa!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001446004_epg.jpg" />
+  </programme>
+  <programme start="20270107151500 -0300" stop="20270107160000 -0300" channel="SPORTV 2">
+    <title lang="pt">Sem Bloqueio</title>
+    <desc lang="pt">O Sem Bloqueio acompanha os bastidores da Seleção Feminina de Vôlei desde a Liga das Nações até a preparação para o mundial. Acompanhe mais um episódio, aqui no Sportv!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000109724_epg.jpg" />
+    <episode-num system="onscreen">S85 E1</episode-num>
+  </programme>
+  <programme start="20270107160000 -0300" stop="20270107173000 -0300" channel="SPORTV 2">
+    <title lang="pt">Corrida Internacional São Silvestre</title>
+    <desc lang="pt">Corrida Internacional São Silvestre: Os maiores fundistas do mundo fecham o ano nas ruas de São Paulo.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001639772_epg.jpg" />
+  </programme>
+  <programme start="20270107173000 -0300" stop="20270107193000 -0300" channel="SPORTV 2">
+    <title lang="pt">Diamond League - 10ª Etapa - Mônaco</title>
+    <desc lang="pt">Acompanhe a Diamond League, uma das principais competições de atletismo com grandes nomes do esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001470857_epg.jpg" />
+  </programme>
+  <programme start="20270107193000 -0300" stop="20270107213000 -0300" channel="SPORTV 2">
+    <title lang="pt">Diamond League - 11ª Etapa - Londres, Inglaterra</title>
+    <desc lang="pt">Acompanhe a Diamond League, uma das principais competições de atletismo com grandes nomes do esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001476275_epg.jpg" />
+  </programme>
+  <programme start="20270107213000 -0300" stop="20270107233000 -0300" channel="SPORTV 2">
+    <title lang="pt">Diamond League - 12ª Etapa - Lausanne, Suiça</title>
+    <desc lang="pt">Acompanhe a Diamond League, uma das principais competições de atletismo com grandes nomes do esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001502070_epg.jpg" />
+  </programme>
+  <programme start="20270107233000 -0300" stop="20270108014000 -0300" channel="SPORTV 2">
+    <title lang="pt">Diamond League - 13ª Etapa - Silésia, Polônia</title>
+    <desc lang="pt">Acompanhe a Diamond League, uma das principais competições de atletismo com grandes nomes do esporte.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001505874_epg.jpg" />
   </programme>
   <programme start="20261231215500 -0300" stop="20270101013000 -0300" channel="SPORTV">
     <title lang="pt">NFL: Baltimore Ravens x Cincinnati Bengals - Ao Vivo</title>
